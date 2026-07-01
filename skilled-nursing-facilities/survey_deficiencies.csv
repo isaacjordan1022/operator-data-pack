@@ -1,0 +1,658 @@
+deficiency_id,facility_id,survey_date,survey_type,f_tag,description,scope_severity,corrected_date,civil_monetary_penalty
+D00001,1,2021-03-09,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2021-05-09,0.0
+D00002,1,2021-03-09,Standard,F-550,Resident Dignity and Respect,G,2021-05-10,7689.4
+D00003,1,2021-03-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2021-05-05,3550.51
+D00004,1,2021-03-09,Standard,F-609,Reporting of Alleged Violations,E,2021-04-15,0.0
+D00005,1,2021-03-09,Standard,F-550,Resident Dignity and Respect,G,2021-04-01,8825.76
+D00006,1,2021-03-09,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,B,2021-05-21,0.0
+D00007,1,2021-03-09,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2021-05-01,0.0
+D00008,1,2021-03-09,Standard,F-641,Accuracy of Assessments (MDS),E,2021-05-09,0.0
+D00009,1,2021-03-09,Standard,F-725,Sufficient Nursing Staff,D,2021-03-31,0.0
+D00010,1,2022-11-15,Standard,F-609,Reporting of Alleged Violations,B,2023-01-07,0.0
+D00011,1,2022-11-15,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2022-12-29,0.0
+D00012,1,2022-11-15,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,I,2022-12-17,10170.66
+D00013,1,2022-11-15,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2022-12-11,0.0
+D00014,1,2022-11-15,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2022-12-20,0.0
+D00015,1,2022-12-04,Complaint,F-684,Quality of Care,G,2023-01-17,4294.47
+D00016,1,2022-12-04,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2023-01-21,0.0
+D00017,1,2023-06-12,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2023-07-06,0.0
+D00018,1,2023-06-12,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,I,2023-07-26,10742.91
+D00019,1,2023-06-12,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2023-07-02,0.0
+D00020,1,2023-06-12,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2023-08-10,0.0
+D00021,1,2023-06-12,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,B,2023-07-06,0.0
+D00022,1,2023-06-12,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2023-07-12,0.0
+D00023,1,2023-06-02,Complaint,F-550,Resident Dignity and Respect,E,2023-07-24,0.0
+D00024,1,2024-09-24,Standard,F-609,Reporting of Alleged Violations,H,2024-10-31,12469.26
+D00025,1,2024-09-24,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",L,2024-11-27,15712.53
+D00026,1,2024-09-24,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2024-11-06,0.0
+D00027,1,2024-09-24,Standard,F-609,Reporting of Alleged Violations,C,2024-11-17,0.0
+D00028,1,2024-09-24,Standard,F-684,Quality of Care,F,2024-11-05,4330.75
+D00029,1,2024-09-24,Standard,F-684,Quality of Care,C,2024-11-27,0.0
+D00030,1,2024-09-24,Standard,F-684,Quality of Care,F,2024-11-07,1500.1
+D00031,1,2024-09-24,Standard,F-880,Infection Prevention & Control,D,2024-10-11,0.0
+D00032,1,2024-09-24,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2024-11-20,0.0
+D00033,1,2024-09-24,Standard,F-550,Resident Dignity and Respect,A,2024-12-06,0.0
+D00034,1,2024-09-24,Standard,F-684,Quality of Care,C,2024-11-04,0.0
+D00035,1,2025-04-14,Standard,F-550,Resident Dignity and Respect,E,2025-05-20,0.0
+D00036,1,2025-04-14,Standard,F-761,Label/Store Drugs and Biologicals,C,2025-04-30,0.0
+D00037,1,2025-04-14,Standard,F-684,Quality of Care,B,2025-05-20,0.0
+D00038,1,2025-04-14,Standard,F-656,Develop/Implement Comprehensive Care Plan,H,2025-06-10,5923.86
+D00039,1,2025-04-14,Standard,F-550,Resident Dignity and Respect,H,2025-06-11,10870.69
+D00040,1,2025-04-14,Standard,F-880,Infection Prevention & Control,E,2025-04-30,0.0
+D00041,1,2025-04-14,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2025-05-16,6286.84
+D00042,2,2021-11-16,Standard,F-761,Label/Store Drugs and Biologicals,C,2022-01-18,0.0
+D00043,2,2021-11-16,Standard,F-880,Infection Prevention & Control,D,2022-01-06,0.0
+D00044,2,2021-11-16,Standard,F-689,Free of Accident Hazards / Supervision / Devices,B,2022-01-29,0.0
+D00045,2,2021-11-16,Standard,F-725,Sufficient Nursing Staff,F,2021-12-08,4719.73
+D00046,2,2021-11-16,Standard,F-656,Develop/Implement Comprehensive Care Plan,I,2021-12-22,23249.12
+D00047,2,2021-11-16,Standard,F-761,Label/Store Drugs and Biologicals,D,2021-12-18,0.0
+D00048,2,2021-11-16,Standard,F-641,Accuracy of Assessments (MDS),B,2021-12-08,0.0
+D00049,2,2021-11-16,Standard,F-761,Label/Store Drugs and Biologicals,C,2021-12-28,0.0
+D00050,2,2021-11-16,Standard,F-761,Label/Store Drugs and Biologicals,F,2021-12-26,3289.25
+D00051,2,2021-11-16,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2021-12-28,0.0
+D00052,2,2022-07-20,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,A,2022-09-16,0.0
+D00053,2,2022-07-20,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2022-10-02,0.0
+D00054,2,2022-07-20,Standard,F-656,Develop/Implement Comprehensive Care Plan,L,2022-09-27,42974.06
+D00055,2,2022-07-20,Standard,F-641,Accuracy of Assessments (MDS),A,2022-09-08,0.0
+D00056,2,2022-07-20,Standard,F-609,Reporting of Alleged Violations,D,2022-09-24,0.0
+D00057,2,2022-07-20,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2022-09-11,0.0
+D00058,2,2022-07-20,Standard,F-725,Sufficient Nursing Staff,F,2022-09-23,5275.63
+D00059,2,2022-07-20,Standard,F-761,Label/Store Drugs and Biologicals,B,2022-09-26,0.0
+D00060,2,2022-07-20,Standard,F-641,Accuracy of Assessments (MDS),C,2022-08-23,0.0
+D00061,2,2023-05-01,Standard,F-609,Reporting of Alleged Violations,G,2023-06-20,6046.0
+D00062,2,2023-05-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2023-05-19,0.0
+D00063,2,2023-05-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2023-06-07,0.0
+D00064,2,2023-05-01,Standard,F-609,Reporting of Alleged Violations,B,2023-06-06,0.0
+D00065,2,2023-05-01,Standard,F-725,Sufficient Nursing Staff,B,2023-05-27,0.0
+D00066,2,2023-05-01,Standard,F-880,Infection Prevention & Control,A,2023-06-03,0.0
+D00067,2,2023-05-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",A,2023-05-28,0.0
+D00068,2,2023-05-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",K,2023-05-18,29075.21
+D00069,2,2023-05-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2023-06-25,5604.68
+D00070,2,2023-05-01,Standard,F-880,Infection Prevention & Control,E,2023-07-06,0.0
+D00071,2,2023-05-01,Standard,F-641,Accuracy of Assessments (MDS),E,2023-05-26,0.0
+D00072,2,2024-02-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2024-03-28,0.0
+D00073,2,2024-02-01,Standard,F-761,Label/Store Drugs and Biologicals,E,2024-04-08,0.0
+D00074,2,2024-02-01,Standard,F-880,Infection Prevention & Control,G,2024-03-01,8141.07
+D00075,2,2024-02-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2024-03-30,2085.42
+D00076,2,2024-02-01,Standard,F-684,Quality of Care,D,2024-04-05,0.0
+D00077,2,2024-02-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2024-02-26,0.0
+D00078,2,2024-02-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,L,2024-03-21,11832.64
+D00079,2,2024-02-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2024-04-14,0.0
+D00080,2,2024-02-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2024-03-05,0.0
+D00081,2,2024-02-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2024-03-22,0.0
+D00082,2,2024-03-01,Complaint,F-725,Sufficient Nursing Staff,C,2024-04-11,0.0
+D00083,2,2024-03-01,Complaint,F-725,Sufficient Nursing Staff,B,2024-04-14,0.0
+D00084,2,2024-03-01,Complaint,F-656,Develop/Implement Comprehensive Care Plan,F,2024-04-24,3310.21
+D00085,2,2025-06-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2025-07-18,0.0
+D00086,2,2025-06-01,Standard,F-550,Resident Dignity and Respect,A,2025-08-04,0.0
+D00087,2,2025-06-01,Standard,F-761,Label/Store Drugs and Biologicals,D,2025-08-14,0.0
+D00088,2,2025-06-01,Standard,F-684,Quality of Care,A,2025-07-01,0.0
+D00089,2,2025-06-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2025-07-27,0.0
+D00090,2,2025-06-01,Standard,F-761,Label/Store Drugs and Biologicals,F,2025-08-11,4072.36
+D00091,2,2025-06-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,G,2025-06-15,4114.02
+D00092,2,2025-06-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2025-07-28,0.0
+D00093,2,2025-12-07,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",A,2026-01-08,0.0
+D00094,2,2025-12-07,Complaint,F-761,Label/Store Drugs and Biologicals,C,2026-01-05,0.0
+D00095,2,2025-10-13,Complaint,F-656,Develop/Implement Comprehensive Care Plan,C,2025-11-03,0.0
+D00096,2,2025-10-13,Complaint,F-684,Quality of Care,A,2025-10-29,0.0
+D00097,2,2025-10-13,Complaint,F-641,Accuracy of Assessments (MDS),D,2025-11-25,0.0
+D00098,3,2021-08-01,Standard,F-880,Infection Prevention & Control,A,2021-10-09,0.0
+D00099,3,2021-08-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2021-08-30,0.0
+D00100,3,2021-08-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2021-09-07,0.0
+D00101,3,2021-08-01,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2021-10-12,5982.26
+D00102,3,2021-10-16,Complaint,F-761,Label/Store Drugs and Biologicals,C,2021-12-05,0.0
+D00103,3,2022-10-08,Standard,F-656,Develop/Implement Comprehensive Care Plan,I,2022-11-22,11802.93
+D00104,3,2022-10-08,Standard,F-684,Quality of Care,H,2022-11-10,18559.21
+D00105,3,2022-10-08,Standard,F-684,Quality of Care,I,2022-11-20,6748.98
+D00106,3,2022-10-08,Standard,F-656,Develop/Implement Comprehensive Care Plan,H,2022-11-25,18608.84
+D00107,3,2022-10-08,Standard,F-880,Infection Prevention & Control,C,2022-11-22,0.0
+D00108,3,2022-10-08,Standard,F-641,Accuracy of Assessments (MDS),A,2022-11-08,0.0
+D00109,3,2023-05-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2023-07-11,0.0
+D00110,3,2023-05-01,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2023-07-07,0.0
+D00111,3,2024-10-10,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2024-11-25,0.0
+D00112,3,2024-10-10,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2024-11-12,0.0
+D00113,3,2024-10-10,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2024-12-07,0.0
+D00114,3,2024-10-10,Standard,F-761,Label/Store Drugs and Biologicals,D,2024-11-26,0.0
+D00115,3,2024-10-26,Complaint,F-641,Accuracy of Assessments (MDS),C,2024-11-12,0.0
+D00116,3,2024-10-26,Complaint,F-684,Quality of Care,D,2024-12-12,0.0
+D00117,3,2024-10-26,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,F,2024-12-02,3004.01
+D00118,3,2024-10-26,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,D,2024-11-26,0.0
+D00119,3,2024-10-26,Complaint,F-684,Quality of Care,E,2024-11-17,0.0
+D00120,3,2025-05-06,Standard,F-689,Free of Accident Hazards / Supervision / Devices,B,2025-05-26,0.0
+D00121,3,2025-05-06,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,F,2025-05-21,2450.95
+D00122,3,2025-05-06,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2025-06-07,0.0
+D00123,3,2025-05-06,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2025-06-21,2812.63
+D00124,3,2025-01-12,Complaint,F-684,Quality of Care,J,2025-02-24,25672.67
+D00125,3,2025-01-12,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2025-02-26,0.0
+D00126,3,2025-01-12,Complaint,F-880,Infection Prevention & Control,C,2025-01-27,0.0
+D00127,3,2025-01-12,Complaint,F-761,Label/Store Drugs and Biologicals,B,2025-02-15,0.0
+D00128,3,2025-01-12,Complaint,F-880,Infection Prevention & Control,D,2025-03-08,0.0
+D00129,4,2021-10-06,Standard,F-689,Free of Accident Hazards / Supervision / Devices,A,2021-12-07,0.0
+D00130,4,2021-10-06,Standard,F-725,Sufficient Nursing Staff,G,2021-11-18,7891.66
+D00131,4,2021-10-06,Standard,F-550,Resident Dignity and Respect,C,2021-10-31,0.0
+D00132,4,2022-07-13,Standard,F-550,Resident Dignity and Respect,C,2022-08-25,0.0
+D00133,4,2022-07-13,Standard,F-684,Quality of Care,D,2022-09-10,0.0
+D00134,4,2022-07-13,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2022-09-02,0.0
+D00135,4,2022-07-13,Standard,F-550,Resident Dignity and Respect,D,2022-08-02,0.0
+D00136,4,2022-07-13,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-09-21,0.0
+D00137,4,2022-07-13,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-09-24,0.0
+D00138,4,2022-07-13,Standard,F-609,Reporting of Alleged Violations,E,2022-08-24,0.0
+D00139,4,2022-07-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2022-09-05,0.0
+D00140,4,2022-07-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,G,2022-07-29,6827.4
+D00141,4,2023-11-03,Standard,F-880,Infection Prevention & Control,F,2023-11-25,5060.05
+D00142,4,2023-11-03,Standard,F-725,Sufficient Nursing Staff,A,2023-12-01,0.0
+D00143,4,2023-11-03,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,B,2023-12-25,0.0
+D00144,4,2023-11-03,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2023-12-22,0.0
+D00145,4,2023-11-03,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2023-12-03,2997.18
+D00146,4,2023-11-03,Standard,F-684,Quality of Care,D,2023-12-08,0.0
+D00147,4,2023-11-03,Standard,F-550,Resident Dignity and Respect,A,2023-12-07,0.0
+D00148,4,2023-11-03,Standard,F-761,Label/Store Drugs and Biologicals,B,2024-01-13,0.0
+D00149,4,2023-11-03,Standard,F-641,Accuracy of Assessments (MDS),C,2023-11-29,0.0
+D00150,4,2024-11-17,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2025-01-19,0.0
+D00151,4,2024-11-17,Standard,F-609,Reporting of Alleged Violations,D,2025-01-04,0.0
+D00152,4,2024-11-17,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2025-01-12,0.0
+D00153,4,2024-11-17,Standard,F-761,Label/Store Drugs and Biologicals,J,2024-12-06,9750.78
+D00154,4,2024-11-17,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,I,2024-12-14,20155.04
+D00155,4,2024-11-17,Standard,F-761,Label/Store Drugs and Biologicals,E,2025-01-23,0.0
+D00156,4,2024-11-17,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2025-01-24,0.0
+D00157,4,2024-11-17,Standard,F-689,Free of Accident Hazards / Supervision / Devices,H,2024-12-31,5235.71
+D00158,4,2025-02-10,Standard,F-641,Accuracy of Assessments (MDS),D,2025-02-28,0.0
+D00159,4,2025-02-10,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2025-03-06,0.0
+D00160,4,2025-02-10,Standard,F-880,Infection Prevention & Control,C,2025-03-31,0.0
+D00161,4,2025-02-10,Standard,F-609,Reporting of Alleged Violations,C,2025-03-20,0.0
+D00162,4,2025-02-10,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2025-04-05,0.0
+D00163,4,2025-02-10,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2025-04-05,0.0
+D00164,4,2025-02-10,Standard,F-641,Accuracy of Assessments (MDS),B,2025-03-03,0.0
+D00165,4,2025-02-10,Standard,F-689,Free of Accident Hazards / Supervision / Devices,A,2025-04-13,0.0
+D00166,4,2025-02-10,Standard,F-656,Develop/Implement Comprehensive Care Plan,B,2025-04-18,0.0
+D00167,4,2025-02-10,Standard,F-641,Accuracy of Assessments (MDS),C,2025-03-18,0.0
+D00168,4,2025-11-07,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,A,2025-12-06,0.0
+D00169,4,2025-11-07,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,F,2025-12-21,2987.29
+D00170,4,2025-11-07,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,F,2025-11-20,2221.18
+D00171,4,2025-01-27,Complaint,F-684,Quality of Care,B,2025-03-26,0.0
+D00172,4,2025-01-27,Complaint,F-609,Reporting of Alleged Violations,E,2025-03-13,0.0
+D00173,4,2025-01-27,Complaint,F-550,Resident Dignity and Respect,E,2025-03-11,0.0
+D00174,5,2021-05-21,Standard,F-609,Reporting of Alleged Violations,B,2021-07-22,0.0
+D00175,5,2021-05-21,Standard,F-656,Develop/Implement Comprehensive Care Plan,B,2021-06-09,0.0
+D00176,5,2021-05-21,Standard,F-684,Quality of Care,C,2021-06-25,0.0
+D00177,5,2021-05-21,Standard,F-880,Infection Prevention & Control,C,2021-06-27,0.0
+D00178,5,2021-05-21,Standard,F-550,Resident Dignity and Respect,A,2021-06-21,0.0
+D00179,5,2021-05-21,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2021-07-23,0.0
+D00180,5,2021-05-21,Standard,F-880,Infection Prevention & Control,A,2021-07-02,0.0
+D00181,5,2021-05-21,Standard,F-550,Resident Dignity and Respect,B,2021-06-05,0.0
+D00182,5,2021-05-21,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2021-07-21,0.0
+D00183,5,2021-05-21,Standard,F-725,Sufficient Nursing Staff,C,2021-07-02,0.0
+D00184,5,2021-05-21,Standard,F-609,Reporting of Alleged Violations,C,2021-07-04,0.0
+D00185,5,2021-05-21,Standard,F-684,Quality of Care,B,2021-06-15,0.0
+D00186,5,2022-02-09,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2022-03-04,0.0
+D00187,5,2022-02-09,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2022-03-27,0.0
+D00188,5,2022-02-09,Standard,F-761,Label/Store Drugs and Biologicals,D,2022-04-10,0.0
+D00189,5,2022-02-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",A,2022-04-16,0.0
+D00190,5,2022-02-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2022-04-22,0.0
+D00191,5,2022-02-09,Standard,F-550,Resident Dignity and Respect,B,2022-03-11,0.0
+D00192,5,2022-02-09,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,F,2022-03-13,6082.17
+D00193,5,2022-02-09,Standard,F-880,Infection Prevention & Control,F,2022-04-16,5149.98
+D00194,5,2022-02-09,Standard,F-656,Develop/Implement Comprehensive Care Plan,C,2022-03-14,0.0
+D00195,5,2022-02-09,Standard,F-761,Label/Store Drugs and Biologicals,E,2022-03-28,0.0
+D00196,5,2022-02-09,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2022-03-05,0.0
+D00197,5,2022-02-09,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2022-03-28,0.0
+D00198,5,2022-02-09,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2022-04-03,0.0
+D00199,5,2022-02-09,Standard,F-684,Quality of Care,D,2022-03-11,0.0
+D00200,5,2022-02-09,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2022-03-21,3991.93
+D00201,5,2022-02-09,Standard,F-550,Resident Dignity and Respect,C,2022-02-25,0.0
+D00202,5,2022-07-03,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2022-08-10,0.0
+D00203,5,2022-07-03,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,C,2022-07-24,0.0
+D00204,5,2022-07-03,Complaint,F-725,Sufficient Nursing Staff,F,2022-07-16,4794.64
+D00205,5,2022-07-03,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-07-26,4305.95
+D00206,5,2023-07-14,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,A,2023-07-30,0.0
+D00207,5,2023-07-14,Standard,F-550,Resident Dignity and Respect,I,2023-07-29,16823.87
+D00208,5,2023-07-14,Standard,F-656,Develop/Implement Comprehensive Care Plan,G,2023-08-13,5278.86
+D00209,5,2023-07-14,Standard,F-684,Quality of Care,I,2023-09-03,10610.43
+D00210,5,2023-07-14,Standard,F-550,Resident Dignity and Respect,E,2023-08-15,0.0
+D00211,5,2023-07-14,Standard,F-880,Infection Prevention & Control,I,2023-09-04,16417.02
+D00212,5,2024-05-18,Standard,F-609,Reporting of Alleged Violations,D,2024-06-28,0.0
+D00213,5,2024-05-18,Standard,F-641,Accuracy of Assessments (MDS),C,2024-06-07,0.0
+D00214,5,2024-05-18,Standard,F-761,Label/Store Drugs and Biologicals,F,2024-06-03,5185.08
+D00215,5,2024-05-18,Standard,F-880,Infection Prevention & Control,J,2024-06-30,21619.97
+D00216,5,2024-05-18,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,H,2024-06-14,12424.15
+D00217,5,2024-05-18,Standard,F-725,Sufficient Nursing Staff,D,2024-06-27,0.0
+D00218,5,2024-05-18,Standard,F-725,Sufficient Nursing Staff,H,2024-07-14,5374.35
+D00219,5,2024-05-18,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2024-07-03,0.0
+D00220,5,2024-05-18,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2024-06-16,0.0
+D00221,5,2024-05-18,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2024-07-06,0.0
+D00222,5,2024-05-18,Standard,F-609,Reporting of Alleged Violations,A,2024-06-06,0.0
+D00223,5,2024-05-18,Standard,F-880,Infection Prevention & Control,E,2024-07-11,0.0
+D00224,5,2024-09-02,Complaint,F-684,Quality of Care,C,2024-09-26,0.0
+D00225,5,2024-09-02,Complaint,F-641,Accuracy of Assessments (MDS),C,2024-09-12,0.0
+D00226,5,2025-05-04,Standard,F-689,Free of Accident Hazards / Supervision / Devices,A,2025-06-04,0.0
+D00227,5,2025-05-04,Standard,F-550,Resident Dignity and Respect,H,2025-05-21,5441.88
+D00228,5,2025-05-04,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2025-06-08,0.0
+D00229,5,2025-05-04,Standard,F-550,Resident Dignity and Respect,B,2025-06-02,0.0
+D00230,5,2025-05-04,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,B,2025-06-06,0.0
+D00231,5,2025-05-04,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2025-07-08,0.0
+D00232,5,2025-05-04,Standard,F-641,Accuracy of Assessments (MDS),D,2025-07-13,0.0
+D00233,5,2025-05-04,Standard,F-761,Label/Store Drugs and Biologicals,C,2025-06-30,0.0
+D00234,5,2025-05-04,Standard,F-684,Quality of Care,D,2025-06-18,0.0
+D00235,6,2021-04-20,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2021-05-24,0.0
+D00236,6,2021-04-20,Standard,F-725,Sufficient Nursing Staff,C,2021-06-24,0.0
+D00237,6,2021-04-20,Standard,F-725,Sufficient Nursing Staff,A,2021-05-26,0.0
+D00238,6,2021-04-20,Standard,F-725,Sufficient Nursing Staff,D,2021-06-15,0.0
+D00239,6,2021-04-20,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2021-06-29,0.0
+D00240,6,2021-04-20,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2021-06-11,0.0
+D00241,6,2021-04-20,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,B,2021-05-19,0.0
+D00242,6,2021-04-20,Standard,F-550,Resident Dignity and Respect,C,2021-06-09,0.0
+D00243,6,2021-04-20,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2021-06-13,0.0
+D00244,6,2021-04-20,Standard,F-880,Infection Prevention & Control,F,2021-06-07,4216.95
+D00245,6,2021-09-12,Complaint,F-609,Reporting of Alleged Violations,H,2021-10-25,13915.74
+D00246,6,2021-09-12,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2021-10-20,5120.31
+D00247,6,2021-09-12,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,A,2021-10-21,0.0
+D00248,6,2021-06-15,Complaint,F-641,Accuracy of Assessments (MDS),K,2021-07-12,15698.28
+D00249,6,2022-06-26,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2022-08-09,0.0
+D00250,6,2022-06-26,Standard,F-550,Resident Dignity and Respect,E,2022-07-18,0.0
+D00251,6,2022-06-26,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2022-08-14,3700.11
+D00252,6,2022-06-26,Standard,F-761,Label/Store Drugs and Biologicals,D,2022-07-14,0.0
+D00253,6,2022-06-26,Standard,F-550,Resident Dignity and Respect,G,2022-08-20,11142.28
+D00254,6,2022-06-26,Standard,F-725,Sufficient Nursing Staff,C,2022-08-02,0.0
+D00255,6,2023-02-01,Standard,F-761,Label/Store Drugs and Biologicals,A,2023-03-21,0.0
+D00256,6,2023-02-01,Standard,F-684,Quality of Care,B,2023-03-08,0.0
+D00257,6,2023-02-01,Standard,F-609,Reporting of Alleged Violations,G,2023-04-03,12025.98
+D00258,6,2023-02-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,B,2023-02-25,0.0
+D00259,6,2023-02-01,Standard,F-641,Accuracy of Assessments (MDS),H,2023-02-22,14915.07
+D00260,6,2023-02-01,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2023-04-14,0.0
+D00261,6,2023-02-01,Standard,F-641,Accuracy of Assessments (MDS),D,2023-04-09,0.0
+D00262,6,2024-07-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2024-09-10,0.0
+D00263,6,2024-07-13,Standard,F-609,Reporting of Alleged Violations,A,2024-09-06,0.0
+D00264,6,2024-07-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2024-09-06,0.0
+D00265,6,2025-11-10,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,G,2026-01-16,9297.86
+D00266,6,2025-11-10,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",K,2025-12-31,37592.38
+D00267,6,2025-11-10,Standard,F-656,Develop/Implement Comprehensive Care Plan,H,2025-12-22,13001.69
+D00268,6,2025-11-10,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2025-12-06,0.0
+D00269,7,2021-08-20,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2021-09-25,0.0
+D00270,7,2021-08-20,Standard,F-689,Free of Accident Hazards / Supervision / Devices,B,2021-10-22,0.0
+D00271,7,2021-08-20,Standard,F-609,Reporting of Alleged Violations,B,2021-10-08,0.0
+D00272,7,2021-08-20,Standard,F-880,Infection Prevention & Control,D,2021-10-28,0.0
+D00273,7,2021-08-20,Standard,F-641,Accuracy of Assessments (MDS),D,2021-10-08,0.0
+D00274,7,2022-06-08,Standard,F-725,Sufficient Nursing Staff,E,2022-08-14,0.0
+D00275,7,2022-06-08,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-07-25,0.0
+D00276,7,2022-06-08,Standard,F-656,Develop/Implement Comprehensive Care Plan,C,2022-08-14,0.0
+D00277,7,2022-06-08,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-07-21,3071.97
+D00278,7,2022-06-08,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2022-07-22,0.0
+D00279,7,2022-06-08,Standard,F-689,Free of Accident Hazards / Supervision / Devices,G,2022-07-14,11188.27
+D00280,7,2022-06-08,Standard,F-761,Label/Store Drugs and Biologicals,E,2022-07-09,0.0
+D00281,7,2022-06-08,Standard,F-725,Sufficient Nursing Staff,G,2022-08-14,11342.5
+D00282,7,2022-05-23,Complaint,F-684,Quality of Care,E,2022-06-13,0.0
+D00283,7,2022-05-23,Complaint,F-684,Quality of Care,D,2022-06-23,0.0
+D00284,7,2023-09-20,Standard,F-880,Infection Prevention & Control,G,2023-11-28,3425.94
+D00285,7,2023-09-20,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2023-10-23,0.0
+D00286,7,2023-09-20,Standard,F-609,Reporting of Alleged Violations,E,2023-11-24,0.0
+D00287,7,2023-09-20,Standard,F-725,Sufficient Nursing Staff,B,2023-10-14,0.0
+D00288,7,2023-09-20,Standard,F-880,Infection Prevention & Control,D,2023-11-28,0.0
+D00289,7,2023-09-20,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2023-11-25,0.0
+D00290,7,2023-09-20,Standard,F-550,Resident Dignity and Respect,D,2023-10-10,0.0
+D00291,7,2023-09-20,Standard,F-609,Reporting of Alleged Violations,F,2023-10-30,4130.42
+D00292,7,2023-09-20,Standard,F-761,Label/Store Drugs and Biologicals,F,2023-12-03,3096.26
+D00293,7,2023-09-20,Standard,F-684,Quality of Care,C,2023-10-28,0.0
+D00294,7,2023-09-20,Standard,F-880,Infection Prevention & Control,F,2023-11-10,1802.54
+D00295,7,2023-09-20,Standard,F-684,Quality of Care,H,2023-11-01,17832.99
+D00296,7,2024-03-26,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2024-04-20,0.0
+D00297,7,2024-03-26,Standard,F-880,Infection Prevention & Control,A,2024-05-27,0.0
+D00298,7,2024-03-26,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2024-06-03,2213.37
+D00299,7,2024-03-26,Standard,F-684,Quality of Care,E,2024-05-28,0.0
+D00300,7,2024-03-26,Standard,F-684,Quality of Care,B,2024-05-05,0.0
+D00301,7,2024-03-26,Standard,F-550,Resident Dignity and Respect,B,2024-05-21,0.0
+D00302,7,2024-03-26,Standard,F-641,Accuracy of Assessments (MDS),B,2024-05-26,0.0
+D00303,7,2024-03-26,Standard,F-656,Develop/Implement Comprehensive Care Plan,C,2024-05-25,0.0
+D00304,7,2024-03-26,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2024-05-04,17132.27
+D00305,7,2025-09-09,Standard,F-684,Quality of Care,B,2025-10-02,0.0
+D00306,7,2025-09-09,Standard,F-550,Resident Dignity and Respect,B,2025-11-22,0.0
+D00307,7,2025-09-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2025-10-14,0.0
+D00308,7,2025-09-09,Standard,F-725,Sufficient Nursing Staff,C,2025-11-03,0.0
+D00309,7,2025-09-09,Standard,F-684,Quality of Care,B,2025-09-30,0.0
+D00310,7,2025-09-09,Standard,F-609,Reporting of Alleged Violations,A,2025-11-03,0.0
+D00311,7,2025-09-09,Standard,F-641,Accuracy of Assessments (MDS),C,2025-09-29,0.0
+D00312,7,2025-09-09,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2025-10-17,0.0
+D00313,7,2025-09-09,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2025-11-03,0.0
+D00314,7,2025-09-09,Standard,F-550,Resident Dignity and Respect,F,2025-09-27,4852.39
+D00315,8,2021-04-13,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,G,2021-06-18,11232.1
+D00316,8,2021-04-13,Standard,F-641,Accuracy of Assessments (MDS),C,2021-05-08,0.0
+D00317,8,2021-04-13,Standard,F-550,Resident Dignity and Respect,E,2021-05-27,0.0
+D00318,8,2021-04-13,Standard,F-880,Infection Prevention & Control,D,2021-05-25,0.0
+D00319,8,2021-04-13,Standard,F-725,Sufficient Nursing Staff,J,2021-04-29,10500.62
+D00320,8,2021-04-13,Standard,F-880,Infection Prevention & Control,E,2021-06-12,0.0
+D00321,8,2021-04-13,Standard,F-689,Free of Accident Hazards / Supervision / Devices,G,2021-05-26,5643.34
+D00322,8,2021-04-13,Standard,F-684,Quality of Care,D,2021-06-17,0.0
+D00323,8,2021-04-13,Standard,F-761,Label/Store Drugs and Biologicals,A,2021-05-09,0.0
+D00324,8,2021-02-08,Complaint,F-725,Sufficient Nursing Staff,D,2021-04-03,0.0
+D00325,8,2021-02-08,Complaint,F-550,Resident Dignity and Respect,A,2021-03-15,0.0
+D00326,8,2021-02-08,Complaint,F-761,Label/Store Drugs and Biologicals,B,2021-03-14,0.0
+D00327,8,2022-07-19,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2022-08-02,0.0
+D00328,8,2022-07-19,Standard,F-641,Accuracy of Assessments (MDS),J,2022-09-19,12687.37
+D00329,8,2022-07-19,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,G,2022-08-20,9402.66
+D00330,8,2022-07-19,Standard,F-641,Accuracy of Assessments (MDS),F,2022-09-06,4637.85
+D00331,8,2022-07-19,Standard,F-609,Reporting of Alleged Violations,C,2022-08-10,0.0
+D00332,8,2022-07-19,Standard,F-641,Accuracy of Assessments (MDS),C,2022-09-07,0.0
+D00333,8,2022-07-19,Standard,F-641,Accuracy of Assessments (MDS),E,2022-09-16,0.0
+D00334,8,2022-07-19,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2022-09-08,3726.12
+D00335,8,2022-07-19,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-08-26,0.0
+D00336,8,2022-07-19,Standard,F-641,Accuracy of Assessments (MDS),D,2022-08-30,0.0
+D00337,8,2022-07-19,Standard,F-725,Sufficient Nursing Staff,C,2022-09-06,0.0
+D00338,8,2022-07-19,Standard,F-725,Sufficient Nursing Staff,D,2022-09-17,0.0
+D00339,8,2023-09-13,Standard,F-609,Reporting of Alleged Violations,D,2023-11-10,0.0
+D00340,8,2023-09-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2023-10-13,0.0
+D00341,8,2023-09-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2023-11-06,0.0
+D00342,8,2023-09-13,Standard,F-725,Sufficient Nursing Staff,I,2023-11-21,25098.94
+D00343,8,2023-09-13,Standard,F-761,Label/Store Drugs and Biologicals,G,2023-10-04,7394.21
+D00344,8,2023-09-13,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2023-10-10,0.0
+D00345,8,2023-09-13,Standard,F-880,Infection Prevention & Control,F,2023-10-24,4007.1
+D00346,8,2023-09-13,Standard,F-761,Label/Store Drugs and Biologicals,E,2023-10-28,0.0
+D00347,8,2023-09-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2023-10-30,0.0
+D00348,8,2023-09-13,Standard,F-684,Quality of Care,E,2023-11-03,0.0
+D00349,8,2023-08-13,Complaint,F-761,Label/Store Drugs and Biologicals,A,2023-09-29,0.0
+D00350,8,2024-11-23,Standard,F-641,Accuracy of Assessments (MDS),D,2025-01-08,0.0
+D00351,8,2024-11-23,Standard,F-550,Resident Dignity and Respect,E,2025-02-03,0.0
+D00352,8,2024-11-23,Standard,F-725,Sufficient Nursing Staff,E,2024-12-30,0.0
+D00353,8,2024-11-23,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2025-01-20,5814.86
+D00354,8,2024-11-23,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2025-02-03,0.0
+D00355,8,2024-11-23,Standard,F-641,Accuracy of Assessments (MDS),E,2025-01-17,0.0
+D00356,8,2024-11-23,Standard,F-880,Infection Prevention & Control,F,2025-01-30,5746.83
+D00357,8,2024-11-23,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",A,2025-02-03,0.0
+D00358,8,2025-03-17,Standard,F-689,Free of Accident Hazards / Supervision / Devices,H,2025-05-11,12703.04
+D00359,8,2025-03-17,Standard,F-684,Quality of Care,B,2025-05-16,0.0
+D00360,8,2025-03-17,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,G,2025-04-29,11699.27
+D00361,8,2025-03-17,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2025-05-16,0.0
+D00362,8,2025-03-17,Standard,F-550,Resident Dignity and Respect,C,2025-04-06,0.0
+D00363,8,2025-03-17,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,F,2025-05-01,2449.27
+D00364,8,2025-03-17,Standard,F-684,Quality of Care,E,2025-04-02,0.0
+D00365,8,2025-03-17,Standard,F-725,Sufficient Nursing Staff,E,2025-05-22,0.0
+D00366,8,2025-03-17,Standard,F-641,Accuracy of Assessments (MDS),G,2025-04-29,6912.1
+D00367,8,2025-08-14,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,B,2025-09-04,0.0
+D00368,8,2025-08-14,Complaint,F-725,Sufficient Nursing Staff,C,2025-10-09,0.0
+D00369,8,2025-08-14,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2025-08-24,0.0
+D00370,8,2025-08-14,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2025-09-06,0.0
+D00371,8,2025-08-09,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2025-09-30,0.0
+D00372,8,2025-01-19,Complaint,F-641,Accuracy of Assessments (MDS),B,2025-02-25,0.0
+D00373,8,2025-01-19,Complaint,F-656,Develop/Implement Comprehensive Care Plan,E,2025-01-30,0.0
+D00374,8,2025-01-19,Complaint,F-684,Quality of Care,C,2025-03-05,0.0
+D00375,8,2025-01-19,Complaint,F-550,Resident Dignity and Respect,F,2025-02-03,6126.46
+D00376,8,2025-01-19,Complaint,F-761,Label/Store Drugs and Biologicals,D,2025-03-02,0.0
+D00377,9,2021-10-09,Standard,F-550,Resident Dignity and Respect,F,2021-10-25,1960.81
+D00378,9,2021-10-09,Standard,F-725,Sufficient Nursing Staff,G,2021-12-03,8992.84
+D00379,9,2021-10-09,Standard,F-684,Quality of Care,G,2021-11-27,8997.07
+D00380,9,2021-10-09,Standard,F-725,Sufficient Nursing Staff,E,2021-10-27,0.0
+D00381,9,2021-10-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",I,2021-11-17,6868.78
+D00382,9,2021-10-09,Standard,F-550,Resident Dignity and Respect,I,2021-12-03,11625.49
+D00383,9,2021-10-09,Standard,F-609,Reporting of Alleged Violations,F,2021-11-14,6489.6
+D00384,9,2021-10-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2021-10-30,0.0
+D00385,9,2021-10-09,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2021-11-06,4936.93
+D00386,9,2021-10-09,Standard,F-550,Resident Dignity and Respect,H,2021-12-19,4543.93
+D00387,9,2021-10-09,Standard,F-550,Resident Dignity and Respect,I,2021-11-19,16465.12
+D00388,9,2021-10-09,Standard,F-725,Sufficient Nursing Staff,E,2021-11-23,0.0
+D00389,9,2021-10-09,Standard,F-684,Quality of Care,C,2021-12-13,0.0
+D00390,9,2021-10-09,Standard,F-641,Accuracy of Assessments (MDS),J,2021-11-13,22939.71
+D00391,9,2021-11-09,Complaint,F-656,Develop/Implement Comprehensive Care Plan,H,2021-12-03,5438.96
+D00392,9,2021-11-09,Complaint,F-684,Quality of Care,F,2021-12-14,5665.71
+D00393,9,2021-11-09,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2021-12-06,0.0
+D00394,9,2021-11-09,Complaint,F-880,Infection Prevention & Control,G,2022-01-04,8475.23
+D00395,9,2021-11-09,Complaint,F-609,Reporting of Alleged Violations,E,2021-12-16,0.0
+D00396,9,2021-04-05,Complaint,F-880,Infection Prevention & Control,D,2021-05-02,0.0
+D00397,9,2021-04-05,Complaint,F-656,Develop/Implement Comprehensive Care Plan,G,2021-04-26,3835.92
+D00398,9,2021-02-22,Complaint,F-656,Develop/Implement Comprehensive Care Plan,D,2021-03-19,0.0
+D00399,9,2021-02-22,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",K,2021-03-29,33789.94
+D00400,9,2021-02-22,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,E,2021-04-17,0.0
+D00401,9,2021-03-05,Complaint,F-725,Sufficient Nursing Staff,H,2021-04-18,5988.51
+D00402,9,2021-09-05,Complaint,F-641,Accuracy of Assessments (MDS),D,2021-09-16,0.0
+D00403,9,2021-09-05,Complaint,F-656,Develop/Implement Comprehensive Care Plan,D,2021-10-18,0.0
+D00404,9,2022-06-16,Standard,F-880,Infection Prevention & Control,G,2022-08-15,11767.57
+D00405,9,2022-06-16,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,H,2022-08-08,12503.86
+D00406,9,2022-06-16,Standard,F-684,Quality of Care,G,2022-07-03,3472.31
+D00407,9,2022-06-16,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,G,2022-07-07,4501.93
+D00408,9,2022-06-16,Standard,F-880,Infection Prevention & Control,E,2022-07-27,0.0
+D00409,9,2022-06-16,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2022-07-24,5097.11
+D00410,9,2022-06-16,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-07-19,0.0
+D00411,9,2022-06-16,Standard,F-684,Quality of Care,E,2022-08-01,0.0
+D00412,9,2022-06-16,Standard,F-684,Quality of Care,G,2022-07-17,8586.28
+D00413,9,2022-06-16,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",G,2022-08-27,4069.89
+D00414,9,2022-06-16,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",G,2022-08-28,4586.1
+D00415,9,2022-06-16,Standard,F-641,Accuracy of Assessments (MDS),F,2022-08-04,5781.53
+D00416,9,2022-06-16,Standard,F-761,Label/Store Drugs and Biologicals,F,2022-08-01,2650.79
+D00417,9,2022-06-16,Standard,F-656,Develop/Implement Comprehensive Care Plan,K,2022-07-01,17195.0
+D00418,9,2022-04-23,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,G,2022-05-23,12628.53
+D00419,9,2022-04-23,Complaint,F-656,Develop/Implement Comprehensive Care Plan,I,2022-05-18,20800.89
+D00420,9,2022-04-23,Complaint,F-641,Accuracy of Assessments (MDS),I,2022-05-10,19213.24
+D00421,9,2022-04-23,Complaint,F-761,Label/Store Drugs and Biologicals,F,2022-05-29,4795.1
+D00422,9,2022-04-23,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2022-06-17,5997.12
+D00423,9,2022-04-23,Complaint,F-725,Sufficient Nursing Staff,A,2022-05-10,0.0
+D00424,9,2022-09-02,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2022-10-02,0.0
+D00425,9,2022-05-01,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,I,2022-05-26,18166.48
+D00426,9,2022-05-01,Complaint,F-656,Develop/Implement Comprehensive Care Plan,H,2022-06-16,7364.72
+D00427,9,2022-05-01,Complaint,F-725,Sufficient Nursing Staff,F,2022-06-02,6225.44
+D00428,9,2022-05-01,Complaint,F-550,Resident Dignity and Respect,E,2022-06-13,0.0
+D00429,9,2022-05-01,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,I,2022-05-13,19314.98
+D00430,9,2022-05-01,Complaint,F-880,Infection Prevention & Control,G,2022-05-11,11944.19
+D00431,9,2022-05-01,Complaint,F-641,Accuracy of Assessments (MDS),F,2022-06-23,4366.84
+D00432,9,2022-05-01,Complaint,F-880,Infection Prevention & Control,D,2022-06-17,0.0
+D00433,9,2023-10-25,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,F,2023-12-27,5946.61
+D00434,9,2023-10-25,Standard,F-641,Accuracy of Assessments (MDS),G,2023-12-22,12029.57
+D00435,9,2023-10-25,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2023-12-16,4779.92
+D00436,9,2023-10-25,Standard,F-880,Infection Prevention & Control,B,2023-11-17,0.0
+D00437,9,2023-10-25,Standard,F-880,Infection Prevention & Control,F,2024-01-06,2767.41
+D00438,9,2023-10-25,Standard,F-641,Accuracy of Assessments (MDS),G,2023-11-14,3436.07
+D00439,9,2023-10-25,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2023-11-17,0.0
+D00440,9,2023-10-25,Standard,F-725,Sufficient Nursing Staff,G,2023-12-29,4635.31
+D00441,9,2023-10-25,Standard,F-684,Quality of Care,E,2023-12-11,0.0
+D00442,9,2023-10-25,Standard,F-761,Label/Store Drugs and Biologicals,H,2023-11-25,14730.93
+D00443,9,2023-10-25,Standard,F-609,Reporting of Alleged Violations,E,2023-12-07,0.0
+D00444,9,2023-10-25,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2023-11-14,4412.12
+D00445,9,2023-10-25,Standard,F-880,Infection Prevention & Control,I,2024-01-03,8953.46
+D00446,9,2023-10-25,Standard,F-725,Sufficient Nursing Staff,D,2023-12-08,0.0
+D00447,9,2023-10-25,Standard,F-761,Label/Store Drugs and Biologicals,G,2023-12-18,5289.74
+D00448,9,2023-10-25,Standard,F-609,Reporting of Alleged Violations,G,2023-11-23,9776.72
+D00449,9,2023-06-15,Complaint,F-880,Infection Prevention & Control,G,2023-07-25,5198.94
+D00450,9,2023-02-13,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,J,2023-03-17,20819.65
+D00451,9,2023-02-13,Complaint,F-609,Reporting of Alleged Violations,D,2023-03-05,0.0
+D00452,9,2023-02-13,Complaint,F-641,Accuracy of Assessments (MDS),A,2023-03-12,0.0
+D00453,9,2024-09-24,Standard,F-641,Accuracy of Assessments (MDS),E,2024-10-15,0.0
+D00454,9,2024-09-24,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2024-11-23,0.0
+D00455,9,2024-09-24,Standard,F-684,Quality of Care,E,2024-10-25,0.0
+D00456,9,2024-09-24,Standard,F-641,Accuracy of Assessments (MDS),D,2024-11-08,0.0
+D00457,9,2024-09-24,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",L,2024-11-30,13582.28
+D00458,9,2024-09-24,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",E,2024-10-14,0.0
+D00459,9,2024-09-24,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2024-10-12,0.0
+D00460,9,2024-09-24,Standard,F-641,Accuracy of Assessments (MDS),K,2024-12-06,28951.65
+D00461,9,2024-09-24,Standard,F-641,Accuracy of Assessments (MDS),E,2024-10-25,0.0
+D00462,9,2024-09-24,Standard,F-550,Resident Dignity and Respect,G,2024-10-15,10430.07
+D00463,9,2024-09-24,Standard,F-656,Develop/Implement Comprehensive Care Plan,C,2024-12-03,0.0
+D00464,9,2024-09-24,Standard,F-641,Accuracy of Assessments (MDS),F,2024-12-06,3502.39
+D00465,9,2024-09-24,Standard,F-684,Quality of Care,D,2024-10-14,0.0
+D00466,9,2024-09-24,Standard,F-550,Resident Dignity and Respect,I,2024-12-01,17155.61
+D00467,9,2024-08-20,Complaint,F-656,Develop/Implement Comprehensive Care Plan,H,2024-10-17,12978.26
+D00468,9,2024-04-04,Complaint,F-761,Label/Store Drugs and Biologicals,G,2024-04-27,4716.02
+D00469,9,2024-03-03,Complaint,F-761,Label/Store Drugs and Biologicals,G,2024-04-11,9053.66
+D00470,9,2024-03-03,Complaint,F-880,Infection Prevention & Control,D,2024-04-14,0.0
+D00471,9,2025-03-01,Standard,F-880,Infection Prevention & Control,J,2025-04-14,32292.48
+D00472,9,2025-03-01,Standard,F-641,Accuracy of Assessments (MDS),G,2025-03-21,3820.71
+D00473,9,2025-03-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,L,2025-05-14,27236.82
+D00474,9,2025-03-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2025-04-08,2741.42
+D00475,9,2025-03-01,Standard,F-684,Quality of Care,G,2025-03-15,11709.41
+D00476,9,2025-03-01,Standard,F-684,Quality of Care,K,2025-04-03,38467.22
+D00477,9,2025-03-01,Standard,F-684,Quality of Care,D,2025-04-05,0.0
+D00478,9,2025-03-01,Standard,F-880,Infection Prevention & Control,J,2025-04-02,21402.87
+D00479,9,2025-03-01,Standard,F-550,Resident Dignity and Respect,D,2025-05-04,0.0
+D00480,9,2025-03-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,H,2025-03-18,17432.44
+D00481,9,2025-03-01,Standard,F-684,Quality of Care,K,2025-03-22,32450.98
+D00482,9,2025-03-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,I,2025-04-14,11304.59
+D00483,9,2025-03-01,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2025-04-20,0.0
+D00484,9,2025-03-01,Standard,F-641,Accuracy of Assessments (MDS),D,2025-05-09,0.0
+D00485,9,2025-03-01,Standard,F-641,Accuracy of Assessments (MDS),I,2025-04-03,11047.07
+D00486,9,2025-08-16,Complaint,F-609,Reporting of Alleged Violations,F,2025-09-28,2151.15
+D00487,9,2025-04-10,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",L,2025-05-05,21158.21
+D00488,9,2025-04-10,Complaint,F-609,Reporting of Alleged Violations,G,2025-06-08,6574.93
+D00489,9,2025-04-10,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,J,2025-05-02,19288.21
+D00490,9,2025-04-10,Complaint,F-684,Quality of Care,F,2025-04-30,1874.4
+D00491,10,2021-03-03,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2021-04-22,0.0
+D00492,10,2021-03-03,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",K,2021-04-21,22935.36
+D00493,10,2021-09-11,Complaint,F-641,Accuracy of Assessments (MDS),F,2021-10-17,2465.83
+D00494,10,2022-06-04,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-07-23,6403.64
+D00495,10,2022-06-04,Standard,F-880,Infection Prevention & Control,C,2022-07-19,0.0
+D00496,10,2022-06-04,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,K,2022-08-05,34178.37
+D00497,10,2022-06-04,Standard,F-725,Sufficient Nursing Staff,B,2022-08-08,0.0
+D00498,10,2022-06-04,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2022-06-20,0.0
+D00499,10,2022-06-04,Standard,F-609,Reporting of Alleged Violations,H,2022-07-09,7437.36
+D00500,10,2022-06-04,Standard,F-550,Resident Dignity and Respect,A,2022-08-10,0.0
+D00501,10,2022-06-04,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2022-07-04,0.0
+D00502,10,2022-05-17,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,C,2022-07-13,0.0
+D00503,10,2022-05-17,Complaint,F-550,Resident Dignity and Respect,H,2022-05-31,11192.04
+D00504,10,2022-09-15,Complaint,F-656,Develop/Implement Comprehensive Care Plan,C,2022-10-06,0.0
+D00505,10,2022-09-15,Complaint,F-880,Infection Prevention & Control,E,2022-10-30,0.0
+D00506,10,2022-09-15,Complaint,F-609,Reporting of Alleged Violations,E,2022-10-13,0.0
+D00507,10,2022-09-15,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-10-22,3574.61
+D00508,10,2022-09-15,Complaint,F-641,Accuracy of Assessments (MDS),C,2022-10-13,0.0
+D00509,10,2022-09-15,Complaint,F-725,Sufficient Nursing Staff,F,2022-10-01,3678.11
+D00510,10,2023-02-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2023-04-09,0.0
+D00511,10,2023-02-13,Standard,F-609,Reporting of Alleged Violations,F,2023-03-20,6381.85
+D00512,10,2023-02-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2023-04-06,0.0
+D00513,10,2023-02-13,Standard,F-725,Sufficient Nursing Staff,C,2023-04-21,0.0
+D00514,10,2023-02-13,Standard,F-609,Reporting of Alleged Violations,G,2023-03-04,11124.79
+D00515,10,2024-06-25,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2024-07-16,0.0
+D00516,10,2024-06-25,Standard,F-725,Sufficient Nursing Staff,D,2024-08-19,0.0
+D00517,10,2024-06-25,Standard,F-609,Reporting of Alleged Violations,E,2024-09-02,0.0
+D00518,10,2024-06-25,Standard,F-609,Reporting of Alleged Violations,B,2024-07-11,0.0
+D00519,10,2024-06-25,Standard,F-725,Sufficient Nursing Staff,B,2024-09-02,0.0
+D00520,10,2024-06-25,Standard,F-684,Quality of Care,H,2024-08-13,5791.67
+D00521,10,2025-05-06,Standard,F-725,Sufficient Nursing Staff,G,2025-06-24,12038.06
+D00522,10,2025-05-06,Standard,F-684,Quality of Care,C,2025-07-17,0.0
+D00523,10,2025-05-06,Standard,F-641,Accuracy of Assessments (MDS),H,2025-05-24,15893.05
+D00524,10,2025-05-06,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2025-06-10,0.0
+D00525,10,2025-05-06,Standard,F-641,Accuracy of Assessments (MDS),F,2025-06-26,2945.49
+D00526,10,2025-05-06,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,A,2025-05-23,0.0
+D00527,10,2025-05-06,Standard,F-641,Accuracy of Assessments (MDS),C,2025-07-18,0.0
+D00528,11,2021-11-07,Standard,F-761,Label/Store Drugs and Biologicals,D,2022-01-18,0.0
+D00529,11,2021-11-07,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2021-12-22,0.0
+D00530,11,2021-11-07,Standard,F-684,Quality of Care,A,2021-12-26,0.0
+D00531,11,2021-11-07,Standard,F-641,Accuracy of Assessments (MDS),H,2022-01-16,7942.66
+D00532,11,2021-01-23,Complaint,F-550,Resident Dignity and Respect,D,2021-03-16,0.0
+D00533,11,2021-01-23,Complaint,F-641,Accuracy of Assessments (MDS),H,2021-03-11,10523.26
+D00534,11,2021-01-23,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2021-02-28,0.0
+D00535,11,2021-01-23,Complaint,F-550,Resident Dignity and Respect,A,2021-02-23,0.0
+D00536,11,2022-02-05,Standard,F-609,Reporting of Alleged Violations,A,2022-03-20,0.0
+D00537,11,2022-02-05,Standard,F-725,Sufficient Nursing Staff,D,2022-03-03,0.0
+D00538,11,2022-02-05,Standard,F-880,Infection Prevention & Control,G,2022-04-12,10685.18
+D00539,11,2022-02-05,Standard,F-761,Label/Store Drugs and Biologicals,D,2022-04-17,0.0
+D00540,11,2022-02-05,Standard,F-641,Accuracy of Assessments (MDS),E,2022-02-22,0.0
+D00541,11,2022-02-05,Standard,F-725,Sufficient Nursing Staff,E,2022-04-20,0.0
+D00542,11,2022-02-05,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2022-03-08,0.0
+D00543,11,2023-05-05,Standard,F-761,Label/Store Drugs and Biologicals,A,2023-05-25,0.0
+D00544,11,2023-05-05,Standard,F-880,Infection Prevention & Control,F,2023-05-31,6313.98
+D00545,11,2023-05-05,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2023-06-12,2553.53
+D00546,11,2023-06-15,Complaint,F-609,Reporting of Alleged Violations,H,2023-08-04,17615.99
+D00547,11,2023-06-15,Complaint,F-684,Quality of Care,D,2023-06-29,0.0
+D00548,11,2023-06-15,Complaint,F-609,Reporting of Alleged Violations,H,2023-07-06,10179.57
+D00549,11,2023-01-26,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2023-03-15,0.0
+D00550,11,2023-01-26,Complaint,F-641,Accuracy of Assessments (MDS),A,2023-02-21,0.0
+D00551,11,2023-01-26,Complaint,F-656,Develop/Implement Comprehensive Care Plan,C,2023-03-02,0.0
+D00552,11,2023-01-26,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2023-02-25,0.0
+D00553,11,2023-01-26,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,E,2023-03-14,0.0
+D00554,11,2023-01-26,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,B,2023-02-11,0.0
+D00555,11,2024-10-10,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,F,2024-12-03,6364.03
+D00556,11,2024-10-10,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2024-11-25,0.0
+D00557,11,2024-10-10,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2024-12-01,0.0
+D00558,11,2024-10-10,Standard,F-761,Label/Store Drugs and Biologicals,B,2024-12-21,0.0
+D00559,11,2024-10-10,Standard,F-725,Sufficient Nursing Staff,C,2024-12-09,0.0
+D00560,11,2024-10-10,Standard,F-609,Reporting of Alleged Violations,A,2024-11-21,0.0
+D00561,11,2024-02-03,Complaint,F-684,Quality of Care,B,2024-03-13,0.0
+D00562,11,2024-02-03,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2024-03-01,0.0
+D00563,11,2024-02-03,Complaint,F-689,Free of Accident Hazards / Supervision / Devices,B,2024-02-25,0.0
+D00564,11,2024-02-03,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,A,2024-03-08,0.0
+D00565,11,2024-02-03,Complaint,F-880,Infection Prevention & Control,H,2024-03-17,5970.45
+D00566,11,2024-02-27,Complaint,F-656,Develop/Implement Comprehensive Care Plan,D,2024-03-11,0.0
+D00567,11,2024-02-27,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2024-03-27,0.0
+D00568,11,2024-02-27,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2024-03-29,0.0
+D00569,11,2024-02-27,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,E,2024-03-15,0.0
+D00570,11,2025-06-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2025-08-19,0.0
+D00571,11,2025-06-13,Standard,F-880,Infection Prevention & Control,C,2025-06-27,0.0
+D00572,11,2025-06-13,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2025-07-24,0.0
+D00573,11,2025-06-13,Standard,F-761,Label/Store Drugs and Biologicals,H,2025-07-20,9533.58
+D00574,11,2025-06-13,Standard,F-609,Reporting of Alleged Violations,I,2025-07-21,7420.96
+D00575,11,2025-06-13,Standard,F-689,Free of Accident Hazards / Supervision / Devices,F,2025-08-26,1649.87
+D00576,11,2025-06-13,Standard,F-641,Accuracy of Assessments (MDS),B,2025-07-06,0.0
+D00577,11,2025-06-13,Standard,F-684,Quality of Care,C,2025-07-31,0.0
+D00578,11,2025-06-13,Standard,F-725,Sufficient Nursing Staff,B,2025-08-01,0.0
+D00579,11,2025-06-13,Standard,F-641,Accuracy of Assessments (MDS),D,2025-08-13,0.0
+D00580,11,2025-06-13,Standard,F-550,Resident Dignity and Respect,A,2025-08-04,0.0
+D00581,11,2025-09-15,Complaint,F-880,Infection Prevention & Control,G,2025-10-20,8837.98
+D00582,11,2025-09-15,Complaint,F-656,Develop/Implement Comprehensive Care Plan,B,2025-11-13,0.0
+D00583,11,2025-09-15,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",C,2025-10-17,0.0
+D00584,11,2025-11-26,Complaint,F-641,Accuracy of Assessments (MDS),E,2025-12-22,0.0
+D00585,11,2025-11-26,Complaint,F-550,Resident Dignity and Respect,A,2025-12-22,0.0
+D00586,11,2025-11-26,Complaint,F-609,Reporting of Alleged Violations,B,2025-12-22,0.0
+D00587,11,2025-11-26,Complaint,F-761,Label/Store Drugs and Biologicals,F,2025-12-08,4465.0
+D00588,11,2025-08-05,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,J,2025-08-19,16588.02
+D00589,12,2021-07-23,Standard,F-880,Infection Prevention & Control,G,2021-10-02,8231.02
+D00590,12,2021-07-23,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2021-08-06,5587.74
+D00591,12,2021-07-23,Standard,F-641,Accuracy of Assessments (MDS),C,2021-08-29,0.0
+D00592,12,2021-07-23,Standard,F-880,Infection Prevention & Control,D,2021-09-12,0.0
+D00593,12,2021-07-23,Standard,F-609,Reporting of Alleged Violations,D,2021-09-02,0.0
+D00594,12,2021-07-23,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,D,2021-08-27,0.0
+D00595,12,2021-07-23,Standard,F-684,Quality of Care,A,2021-09-15,0.0
+D00596,12,2021-07-23,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2021-08-25,10428.97
+D00597,12,2021-07-23,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2021-08-14,0.0
+D00598,12,2021-07-14,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,G,2021-08-24,5363.33
+D00599,12,2021-07-14,Complaint,F-656,Develop/Implement Comprehensive Care Plan,I,2021-08-08,19893.62
+D00600,12,2021-07-14,Complaint,F-684,Quality of Care,C,2021-07-27,0.0
+D00601,12,2021-07-14,Complaint,F-880,Infection Prevention & Control,D,2021-08-30,0.0
+D00602,12,2021-07-14,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,C,2021-08-18,0.0
+D00603,12,2022-04-26,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-05-17,1910.79
+D00604,12,2022-04-26,Standard,F-761,Label/Store Drugs and Biologicals,B,2022-06-03,0.0
+D00605,12,2022-04-26,Standard,F-656,Develop/Implement Comprehensive Care Plan,E,2022-06-14,0.0
+D00606,12,2022-04-26,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,H,2022-07-09,5647.83
+D00607,12,2022-04-26,Standard,F-550,Resident Dignity and Respect,E,2022-05-14,0.0
+D00608,12,2022-04-26,Standard,F-725,Sufficient Nursing Staff,D,2022-05-30,0.0
+D00609,12,2022-04-26,Standard,F-550,Resident Dignity and Respect,C,2022-06-16,0.0
+D00610,12,2022-04-26,Standard,F-609,Reporting of Alleged Violations,G,2022-06-26,6675.78
+D00611,12,2022-04-26,Standard,F-761,Label/Store Drugs and Biologicals,C,2022-07-05,0.0
+D00612,12,2022-04-26,Standard,F-725,Sufficient Nursing Staff,C,2022-05-23,0.0
+D00613,12,2022-04-26,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2022-06-05,0.0
+D00614,12,2022-04-26,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2022-07-05,2556.49
+D00615,12,2022-03-04,Complaint,F-641,Accuracy of Assessments (MDS),C,2022-04-22,0.0
+D00616,12,2022-03-04,Complaint,F-641,Accuracy of Assessments (MDS),C,2022-03-23,0.0
+D00617,12,2022-03-04,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",G,2022-03-31,8497.34
+D00618,12,2022-03-04,Complaint,F-550,Resident Dignity and Respect,D,2022-04-21,0.0
+D00619,12,2022-03-04,Complaint,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,C,2022-04-10,0.0
+D00620,12,2023-11-15,Standard,F-656,Develop/Implement Comprehensive Care Plan,G,2024-01-05,12708.15
+D00621,12,2023-11-15,Standard,F-656,Develop/Implement Comprehensive Care Plan,F,2023-12-13,5163.2
+D00622,12,2023-11-15,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",G,2024-01-08,6439.48
+D00623,12,2023-11-15,Standard,F-725,Sufficient Nursing Staff,B,2023-12-14,0.0
+D00624,12,2023-11-15,Standard,F-641,Accuracy of Assessments (MDS),F,2023-12-10,4172.07
+D00625,12,2023-11-15,Standard,F-689,Free of Accident Hazards / Supervision / Devices,C,2023-12-07,0.0
+D00626,12,2023-11-15,Standard,F-641,Accuracy of Assessments (MDS),A,2024-01-16,0.0
+D00627,12,2023-11-15,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2024-01-28,0.0
+D00628,12,2023-11-15,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,B,2023-12-22,0.0
+D00629,12,2023-08-22,Complaint,F-550,Resident Dignity and Respect,F,2023-09-05,1917.19
+D00630,12,2023-08-22,Complaint,F-656,Develop/Implement Comprehensive Care Plan,D,2023-10-08,0.0
+D00631,12,2023-08-22,Complaint,F-609,Reporting of Alleged Violations,E,2023-09-21,0.0
+D00632,12,2024-11-13,Standard,F-641,Accuracy of Assessments (MDS),B,2024-12-30,0.0
+D00633,12,2024-11-13,Standard,F-550,Resident Dignity and Respect,D,2025-01-25,0.0
+D00634,12,2024-11-13,Standard,F-656,Develop/Implement Comprehensive Care Plan,I,2025-01-16,10818.26
+D00635,12,2024-11-13,Standard,F-641,Accuracy of Assessments (MDS),B,2024-12-14,0.0
+D00636,12,2024-11-13,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,F,2024-12-28,4591.04
+D00637,12,2024-11-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2024-12-14,0.0
+D00638,12,2024-11-13,Standard,F-656,Develop/Implement Comprehensive Care Plan,D,2025-01-09,0.0
+D00639,12,2024-11-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",F,2025-01-04,6187.95
+D00640,12,2024-11-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",G,2024-12-18,4568.18
+D00641,12,2024-11-13,Standard,F-684,Quality of Care,G,2024-12-25,8201.52
+D00642,12,2024-11-13,Standard,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",H,2025-01-14,7269.92
+D00643,12,2024-11-13,Standard,F-550,Resident Dignity and Respect,E,2025-01-21,0.0
+D00644,12,2024-11-13,Standard,F-684,Quality of Care,B,2024-12-27,0.0
+D00645,12,2024-11-13,Standard,F-686,Treatment/Svcs to Prevent/Heal Pressure Ulcers,I,2024-11-27,10418.19
+D00646,12,2024-11-13,Standard,F-550,Resident Dignity and Respect,C,2025-01-24,0.0
+D00647,12,2024-10-16,Complaint,F-725,Sufficient Nursing Staff,A,2024-11-29,0.0
+D00648,12,2024-10-16,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",D,2024-10-28,0.0
+D00649,12,2024-03-24,Complaint,F-812,"Food Procurement, Store/Prepare/Serve - Sanitary",B,2024-04-26,0.0
+D00650,12,2024-03-24,Complaint,F-550,Resident Dignity and Respect,E,2024-04-16,0.0
+D00651,12,2025-11-01,Standard,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,D,2025-12-23,0.0
+D00652,12,2025-11-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,A,2025-12-15,0.0
+D00653,12,2025-11-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,D,2025-12-03,0.0
+D00654,12,2025-11-01,Standard,F-609,Reporting of Alleged Violations,G,2025-12-15,9754.67
+D00655,12,2025-11-01,Standard,F-689,Free of Accident Hazards / Supervision / Devices,E,2025-12-31,0.0
+D00656,12,2025-04-03,Complaint,F-758,Free from Unnecessary Psychotropic Meds/PRN Use,A,2025-04-27,0.0
+D00657,12,2025-04-03,Complaint,F-656,Develop/Implement Comprehensive Care Plan,A,2025-04-23,0.0

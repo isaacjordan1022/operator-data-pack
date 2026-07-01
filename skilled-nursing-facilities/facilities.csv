@@ -1,0 +1,13 @@
+facility_id,facility_name,facility_type,address,city,state,zip,latitude,longitude,licensed_beds,certified_beds,year_opened,overall_star,health_inspection_star,staffing_star,quality_measure_star,medical_director,administrator,cms_ccn
+1,Cedar Grove of Dublin,SNF+ALF,6188 Ridge Ave,Dublin,OH,43017,40.0992,-83.1141,148,115,1998,4,4,4,4,Dr. Allan Pruitt,Rebecca Tolliver,486625
+2,Cedar Grove North Indy,SNF,7002 Willow Pkwy,Indianapolis,IN,46220,39.868,-86.145,132,125,2004,3,3,3,4,Dr. Sofia Mendel,Marcus DeLeon,466204
+3,Cedar Grove of Nashville,SNF+ALF,594 Maple St,Nashville,TN,37203,36.1512,-86.7902,160,124,1995,4,4,3,5,Dr. Raymond Chu,Priya Anand,443026
+4,Cedar Grove Riverbend,SNF,7873 Chestnut St,Louisville,KY,40204,38.238,-85.7148,120,114,2001,3,4,2,3,Dr. Denise Farah,Gerald Whitmore,253565
+5,Cedar Grove Gateway,SNF,4547 Ridge Ln,St. Louis,MO,63108,38.648,-90.261,138,131,1992,3,3,3,3,Dr. Nathaniel Boone,Sandra Ekwueme,461047
+6,Cedar Grove Queen City,SNF+ALF,7193 Maple Ln,Cincinnati,OH,45219,39.129,-84.515,150,117,2007,5,5,4,5,Dr. Lucia Fontaine,Thomas Radcliffe,432182
+7,Cedar Grove Charlotte South,SNF,7365 Cedar St,Charlotte,NC,28209,35.181,-80.848,128,121,2011,3,2,3,3,Dr. Malik Osei,Nia Callahan,195210
+8,Cedar Grove Peachtree,SNF+ALF,2577 Oak Dr,Atlanta,GA,30309,33.792,-84.385,172,134,1989,2,2,2,3,Dr. Karen Vasquez,Douglas Reinhardt,254074
+9,Cedar Grove Bluff City,SNF,8914 Willow St,Memphis,TN,38104,35.136,-89.991,116,110,2003,2,1,2,2,Dr. Peter Halloran,Yvette Boudreaux,403293
+10,Cedar Grove Heartland,SNF,4589 Cedar St,Kansas City,MO,64111,39.053,-94.59,124,117,2009,4,4,4,4,Dr. Anjali Rao,Kwame Asante,305302
+11,Cedar Grove Grand River,ALF,4633 Chestnut Dr,Grand Rapids,MI,49503,42.975,-85.662,90,0,2013,4,5,4,4,Dr. Gordon Bittner,Helen Sorensen,355980
+12,Cedar Grove Smoky Ridge,SNF,7153 Maple Ln,Knoxville,TN,37917,35.999,-83.911,122,115,2000,3,3,3,3,Dr. Yvonne Castille,Roberto Fuentes,498268

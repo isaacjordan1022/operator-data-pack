@@ -1,0 +1,52 @@
+project_id,property_id,category,description,start_date,completion_date,budget,actual_cost,status
+CX-0001,PROP-0001,Roof,Full roof replacement / recoat,2023-02-20,2023-08-05,812000,782500,Complete
+CX-0002,PROP-0001,Roof,Full roof replacement / recoat,2024-12-21,2025-01-26,1729000,1730900,Complete
+CX-0003,PROP-0002,Lobby Renovation,Lobby modernization and finishes,2025-05-15,2025-09-19,826000,967300,Complete
+CX-0004,PROP-0003,Parking,"Lot resurface, restripe, LED lighting",2023-02-22,2023-08-27,488000,524400,Complete
+CX-0005,PROP-0004,Parking,"Lot resurface, restripe, LED lighting",2023-02-14,2023-04-30,2165000,2102200,Complete
+CX-0006,PROP-0004,Elevator,Elevator modernization,2023-06-21,2023-09-24,712000,692100,Complete
+CX-0007,PROP-0004,Facade,Facade repair and repaint / EIFS,2023-07-18,2024-02-11,1562000,1504300,Complete
+CX-0008,PROP-0004,Unit Turns,"Interior renovation, unit turns package",2023-06-22,2024-02-15,2181000,2346100,Complete
+CX-0009,PROP-0004,Parking,"Lot resurface, restripe, LED lighting",2023-01-13,2023-04-15,987000,1145500,Complete
+CX-0010,PROP-0005,Facade,Facade repair and repaint / EIFS,2025-07-31,2025-12-07,186000,177600,Complete
+CX-0011,PROP-0005,Roof,Full roof replacement / recoat,2023-05-10,2023-12-25,936000,856800,Complete
+CX-0012,PROP-0005,Lobby Renovation,Lobby modernization and finishes,2021-04-05,2021-06-22,1364000,1537000,Complete
+CX-0013,PROP-0006,HVAC,Rooftop unit / chiller replacement,2023-07-22,2023-11-14,431000,451100,Complete
+CX-0014,PROP-0007,Roof,Full roof replacement / recoat,2022-08-16,2023-02-26,1265000,1419700,Complete
+CX-0015,PROP-0007,Lobby Renovation,Lobby modernization and finishes,2021-08-04,2022-03-21,1244000,1335900,Complete
+CX-0016,PROP-0008,Roof,Full roof replacement / recoat,2023-08-24,2024-03-24,37000,41900,Complete
+CX-0017,PROP-0008,Parking,"Lot resurface, restripe, LED lighting",2025-08-28,,145000,69400,In Progress
+CX-0018,PROP-0008,Elevator,Elevator modernization,2025-04-09,2025-12-08,67000,66100,Complete
+CX-0019,PROP-0009,Lobby Renovation,Lobby modernization and finishes,2022-02-27,2022-09-10,1454000,1612200,Complete
+CX-0020,PROP-0010,Unit Turns,"Interior renovation, unit turns package",2024-01-28,2024-08-06,117000,122100,Complete
+CX-0021,PROP-0010,Unit Turns,"Interior renovation, unit turns package",2022-06-02,2022-12-31,261000,245000,Complete
+CX-0022,PROP-0011,Lobby Renovation,Lobby modernization and finishes,2023-08-09,2023-11-17,167000,184700,Complete
+CX-0023,PROP-0012,HVAC,Rooftop unit / chiller replacement,2024-01-30,2024-06-08,710000,770800,Complete
+CX-0024,PROP-0013,Unit Turns,"Interior renovation, unit turns package",2024-11-02,2024-12-17,406000,404200,Complete
+CX-0025,PROP-0013,Elevator,Elevator modernization,2023-03-09,2023-04-15,729000,794100,Complete
+CX-0026,PROP-0014,Lobby Renovation,Lobby modernization and finishes,2023-05-05,2023-09-12,287000,314900,Complete
+CX-0027,PROP-0014,Facade,Facade repair and repaint / EIFS,2024-06-05,2024-08-31,196000,198300,Complete
+CX-0028,PROP-0014,HVAC,Rooftop unit / chiller replacement,2021-05-15,2021-08-11,330000,338100,Complete
+CX-0029,PROP-0015,Parking,"Lot resurface, restripe, LED lighting",2023-02-25,2023-06-14,283000,274900,Complete
+CX-0030,PROP-0016,HVAC,Rooftop unit / chiller replacement,2023-11-01,2024-06-21,164000,151900,Complete
+CX-0031,PROP-0016,HVAC,Rooftop unit / chiller replacement,2025-07-21,,94000,41000,In Progress
+CX-0032,PROP-0017,Roof,Full roof replacement / recoat,2022-10-18,2023-01-17,344000,333300,Complete
+CX-0033,PROP-0017,Parking,"Lot resurface, restripe, LED lighting",2023-06-08,2023-08-21,1580000,1760600,Complete
+CX-0034,PROP-0017,Lobby Renovation,Lobby modernization and finishes,2023-01-30,2023-03-31,315000,285600,Complete
+CX-0035,PROP-0018,Elevator,Elevator modernization,2025-11-05,,272000,110100,In Progress
+CX-0036,PROP-0018,Unit Turns,"Interior renovation, unit turns package",2023-03-02,2023-08-07,142000,138700,Complete
+CX-0037,PROP-0019,Elevator,Elevator modernization,2021-12-08,2022-08-20,639000,747400,Complete
+CX-0038,PROP-0020,Unit Turns,"Interior renovation, unit turns package",2021-02-08,2021-09-16,251000,260900,Complete
+CX-0039,PROP-0020,Facade,Facade repair and repaint / EIFS,2021-02-12,2021-08-08,219000,221800,Complete
+CX-0040,PROP-0021,Unit Turns,"Interior renovation, unit turns package",2025-01-25,2025-03-28,554000,626500,Complete
+CX-0041,PROP-0022,Unit Turns,"Interior renovation, unit turns package",2023-09-25,2024-01-30,548000,536000,Complete
+CX-0042,PROP-0022,HVAC,Rooftop unit / chiller replacement,2021-06-08,2021-11-18,678000,710600,Complete
+CX-0043,PROP-0022,Lobby Renovation,Lobby modernization and finishes,2024-09-28,2025-02-09,127000,140300,Complete
+CX-0044,PROP-0023,HVAC,Rooftop unit / chiller replacement,2025-12-01,,319000,205800,In Progress
+CX-0045,PROP-0024,Unit Turns,"Interior renovation, unit turns package",2024-02-14,2024-08-22,125000,118300,Complete
+CX-0046,PROP-0024,Lobby Renovation,Lobby modernization and finishes,2022-03-17,2022-06-15,26000,27100,Complete
+CX-0047,PROP-0025,Lobby Renovation,Lobby modernization and finishes,2025-09-26,,396000,213800,In Progress
+CX-0048,PROP-0025,HVAC,Rooftop unit / chiller replacement,2024-01-07,2024-05-20,406000,406300,Complete
+CX-0049,PROP-0026,Lobby Renovation,Lobby modernization and finishes,2022-07-01,2023-02-22,422000,443000,Complete
+CX-0050,PROP-0027,Elevator,Elevator modernization,2022-07-25,2023-03-15,277000,324800,Complete
+CX-0051,PROP-0028,Lobby Renovation,Lobby modernization and finishes,2023-09-30,2024-02-27,360000,377500,Complete

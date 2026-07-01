@@ -1,0 +1,29 @@
+property_id,property_name,property_type,asset_class,address,city,state,zip,latitude,longitude,year_built,rentable_sqft,num_units,acquisition_date,acquisition_price,current_valuation,going_in_cap_rate,current_occupancy_pct,market,submarket
+PROP-0001,Cadence Flex Center,Industrial,C,7634 Bridgewater Ln,Dallas,TX,34908,32.851945,-96.953083,1997,637079,7,2023-12-11,78539000,86019000,7.56,100.0,Dallas,Uptown
+PROP-0002,Gateway Flex Center,Industrial,A,6895 Wade St,Atlanta,GA,30421,33.736638,-84.422266,1980,522746,11,2021-10-12,51287000,59265000,6.96,90.9,Atlanta,West Midtown
+PROP-0003,Ashford Square,Retail,B,8066 Broad Dr,Charlotte,NC,13353,35.133404,-80.799648,1997,182322,26,2022-09-28,41228000,47454000,5.16,80.8,Charlotte,Ballantyne
+PROP-0004,Highland Residences,Multifamily,B,443 Innovation Ln,Nashville,TN,15247,36.02807,-86.808391,2006,222981,233,2023-07-16,50678000,58270000,6.35,94.0,Nashville,The Gulch
+PROP-0005,Sterling Union,Mixed-Use,B,4122 Meridian Pkwy,Phoenix,AZ,31488,33.41422,-112.061317,1990,349294,179,2022-08-21,85685000,101454000,6.88,92.0,Phoenix,Chandler
+PROP-0006,Halcyon Corporate Center,Office,A,7243 Cedar Ln,Tampa,FL,62129,27.844784,-82.53698,2020,210866,10,2024-08-19,75267000,77974000,6.87,90.0,Tampa,Downtown Tampa
+PROP-0007,Gateway Plaza,Office,B,5881 Copperfield Dr,Austin,TX,50232,30.224841,-97.724486,2015,297011,17,2021-07-24,102905000,131084000,6.13,88.2,Austin,Southwest Austin
+PROP-0008,Kestrel Crossing,Retail,A,198 Northgate Dr,Raleigh,NC,22622,35.698354,-78.613119,1984,55717,31,2021-05-01,14403000,17789000,6.06,96.8,Raleigh,RTP
+PROP-0009,Everline Distribution,Industrial,B,1166 Northgate St,Philadelphia,PA,99223,39.948297,-75.023766,1982,527383,11,2022-04-14,46505000,33484000,5.72,90.9,Philadelphia,University City
+PROP-0010,Cornerstone Marketplace,Retail,A,9481 Innovation Blvd,Newark,NJ,21048,40.633465,-74.158593,1991,60003,18,2023-12-29,19378000,20808000,7.05,94.4,Newark,Newark CBD
+PROP-0011,Rowan at the Domain,Multifamily,A,7795 Cedar Dr,Dallas,TX,93474,32.893616,-96.885564,1984,167178,187,2024-12-28,51622000,53792000,6.15,98.4,Dallas,Uptown
+PROP-0012,Cadence Crossing,Retail,A,1567 Summit Ln,Atlanta,GA,19530,33.822272,-84.494111,2016,181282,27,2021-07-11,59535000,74387000,6.11,100.0,Atlanta,West Midtown
+PROP-0013,Vantage Living,Multifamily,C,4726 Sterling Ln,Charlotte,NC,77801,35.377248,-80.911359,1996,300861,297,2022-09-23,74210000,90991000,4.56,92.3,Charlotte,Ballantyne
+PROP-0014,Copper Industrial Park,Industrial,A,9160 Northgate Dr,Nashville,TN,24897,36.155159,-86.922218,2018,265260,6,2022-10-25,39367000,42071000,4.85,83.3,Nashville,Music Row
+PROP-0015,Sterling Collective,Mixed-Use,A,628 Summit Dr,Phoenix,AZ,95394,33.429346,-112.095311,1984,202392,67,2024-04-28,57491000,61826000,6.16,80.8,Phoenix,Camelback Corridor
+PROP-0016,Sterling Tower,Office,A,3298 Broad Rd,Tampa,FL,87180,27.861607,-82.361909,2018,125224,24,2021-03-17,50618000,59244000,7.73,95.8,Tampa,Downtown Tampa
+PROP-0017,Ironworks Flex Center,Industrial,B,4226 Westshore Dr,Austin,TX,96443,30.29088,-97.772853,1994,373274,6,2021-08-30,43352000,47853000,5.75,100.0,Austin,CBD
+PROP-0018,Watermark Corporate Center,Office,B,1776 Highland Pkwy,Raleigh,NC,63430,35.784924,-78.693994,2002,148317,25,2023-12-09,37450000,42084000,6.53,88.0,Raleigh,Cary
+PROP-0019,Cadence Commerce Park,Industrial,C,6199 Highland Blvd,Philadelphia,PA,74909,39.955223,-75.262525,2012,170376,2,2023-01-30,22772000,25859000,6.22,100.0,Philadelphia,University City
+PROP-0020,Watermark Collective,Mixed-Use,B,9494 Sterling St,Newark,NJ,80226,40.800801,-74.086922,2018,371469,148,2024-08-04,105293000,113097000,5.02,88.2,Newark,Harrison
+PROP-0021,Watermark Tower,Office,C,8519 Broad Rd,Dallas,TX,76439,32.845244,-96.729654,1994,129097,21,2022-01-31,44382000,56752000,4.54,90.5,Dallas,Legacy West
+PROP-0022,Everline Residences,Multifamily,C,8557 Union Ln,Atlanta,GA,27838,33.711258,-84.351249,1979,274730,331,2021-06-05,92639000,112871000,6.7,94.0,Atlanta,West Midtown
+PROP-0023,Wexford Shops,Retail,A,8033 Gateway Dr,Charlotte,NC,58584,35.217697,-80.776738,2006,144977,27,2024-12-01,45800000,48225000,7.56,100.0,Charlotte,SouthEnd
+PROP-0024,Everline Crossing,Retail,C,3825 Copperfield Dr,Nashville,TN,51269,36.044257,-86.852651,1997,47598,11,2022-01-31,16032000,19452000,6.53,100.0,Nashville,Music Row
+PROP-0025,Cadence Apartments,Multifamily,B,5821 Copperfield Ave,Phoenix,AZ,95305,33.477354,-111.968347,2006,222108,249,2022-09-03,59254000,72518000,6.64,95.6,Phoenix,Scottsdale
+PROP-0026,Legacy Center,Office,B,5912 Vantage Dr,Tampa,FL,38458,27.948531,-82.432087,2012,140636,27,2022-08-20,35961000,46094000,5.88,92.6,Tampa,Downtown Tampa
+PROP-0027,Marlowe Plaza,Office,B,7392 Parkway Blvd,Austin,TX,16987,30.267707,-97.535286,2002,259203,38,2024-03-26,102681000,112401000,7.14,97.4,Austin,Domain
+PROP-0028,Everline Flats,Multifamily,A,4550 Union Pkwy,Raleigh,NC,37986,35.633088,-78.665049,2010,180180,195,2024-04-22,50684000,56078000,5.73,97.4,Raleigh,RTP

@@ -1,0 +1,19 @@
+vendor_id,vendor_name,category,annual_spend,contract_start,contract_end,primary_facility_or_ALL,rating,is_preferred
+V001,MidStates Pharmacy Solutions,Pharmacy,2102272.05,2019-04-01,2022-04-01,ALL,3.8,True
+V002,Bluegrass LTC Pharmacy,Pharmacy,1864586.67,2020-08-01,2023-08-01,4,3.3,True
+V003,Ascend Rehab Partners,Therapy Contract,3984951.07,2021-08-01,2023-08-01,ALL,3.7,True
+V004,Momentum Therapy Group,Therapy Contract,3151872.2,2021-11-01,2023-11-01,8,4.1,False
+V005,Guardian Medical Supply Co.,Medical Supplies,1319198.32,2023-06-01,2027-06-01,ALL,4.3,False
+V006,HeartlandFresh Food Service,Food Service,2229740.72,2021-05-01,2025-05-01,ALL,4.2,True
+V007,Crisp Linen & Laundry,Laundry,292677.41,2021-02-01,2025-02-01,ALL,3.0,True
+V008,EverClean Waste Management,Waste,99196.12,2019-02-01,2021-02-01,ALL,3.8,False
+V009,Breathe Easy Oxygen & DME,Oxygen & DME,375896.3,2022-02-01,2026-02-01,ALL,4.2,True
+V010,Premier Nurse Staffing,Staffing Agency,1388898.2,2022-12-01,2025-12-01,ALL,3.4,True
+V011,OnCall Healthcare Staffing,Staffing Agency,1507607.15,2020-06-01,2023-06-01,9,4.4,True
+V012,Precision Clinical Labs,Lab,682557.49,2023-04-01,2027-04-01,ALL,4.2,False
+V013,Compassus Hospice Partners,Hospice Partner,27864.08,2020-09-01,2022-09-01,ALL,4.0,True
+V014,Cornerstone Incontinence Supply,Medical Supplies,410544.75,2021-09-01,2024-09-01,ALL,4.6,False
+V015,Apex Glove & PPE Distributors,Medical Supplies,1338937.54,2020-03-01,2024-03-01,ALL,4.2,True
+V016,Summit Wound Care Products,Medical Supplies,1274865.86,2023-11-01,2026-11-01,ALL,4.8,True
+V017,Riverside Dietary Consultants,Food Service,1822760.55,2023-08-01,2027-08-01,3,3.8,False
+V018,Sterling Environmental Services,Waste,194631.4,2022-03-01,2025-03-01,6,4.3,True

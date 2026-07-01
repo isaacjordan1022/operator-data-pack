@@ -1,0 +1,40 @@
+vendor_id,vendor_name,service_category,primary_market,annual_contract_value,contract_start,contract_end,rating,is_preferred
+VEN-0001,Summit Landscaping LLC,Landscaping,Newark,167900,2019-12-29,2020-12-28,4.2,N
+VEN-0002,Guardian Landscaping Services,Landscaping,Charlotte,70100,2021-07-14,2022-07-14,4.8,N
+VEN-0003,Cornerstone Landscaping LLC,Landscaping,Newark,117200,2022-02-12,2023-02-12,4.3,N
+VEN-0004,Guardian HVAC LLC,HVAC,Atlanta,238100,2020-08-20,2021-08-20,3.9,Y
+VEN-0005,ProTech HVAC Solutions,HVAC,Newark,26500,2022-08-22,2024-08-21,5.0,Y
+VEN-0006,Reliable HVAC LLC,HVAC,Nashville,32000,2021-02-26,2022-02-26,4.1,N
+VEN-0007,United Janitorial LLC,Janitorial,Charlotte,115900,2021-06-27,2023-06-27,3.8,N
+VEN-0008,Premier Janitorial Co,Janitorial,Nashville,108200,2020-04-19,2023-04-19,3.3,N
+VEN-0009,Allstate Janitorial Solutions,Janitorial,Charlotte,232700,2020-04-08,2022-04-08,4.9,N
+VEN-0010,Cornerstone Janitorial Solutions,Janitorial,Tampa,147200,2021-03-21,2024-03-20,4.5,N
+VEN-0011,Frontline Janitorial Group,Janitorial,Philadelphia,98800,2023-01-17,2024-01-17,4.6,N
+VEN-0012,Reliable Security Group,Security,Charlotte,185600,2022-09-07,2023-09-07,3.9,Y
+VEN-0013,Premier Security LLC,Security,Newark,19800,2022-08-30,2025-08-29,3.7,N
+VEN-0014,Reliable Security Co,Security,Philadelphia,16300,2021-05-23,2022-05-23,4.6,N
+VEN-0015,Precision Security Group,Security,Dallas,18800,2022-01-29,2023-01-29,4.2,N
+VEN-0016,Reliable Security LLC,Security,Atlanta,108400,2022-02-05,2023-02-05,4.2,N
+VEN-0017,Regional Elevator Services,Elevator,Philadelphia,57500,2022-11-26,2024-11-25,4.8,N
+VEN-0018,Elite Elevator Solutions,Elevator,Austin,70300,2019-12-04,2022-12-03,3.9,Y
+VEN-0019,Cornerstone Elevator Co,Elevator,Philadelphia,46600,2022-07-15,2025-07-14,3.8,Y
+VEN-0020,ProTech Elevator Co,Elevator,Philadelphia,70400,2020-07-14,2022-07-14,3.8,N
+VEN-0021,Regional Plumbing LLC,Plumbing,Raleigh,229800,2023-06-14,2026-06-13,3.5,N
+VEN-0022,Summit Plumbing Co,Plumbing,Raleigh,196100,2020-10-13,2022-10-13,4.8,N
+VEN-0023,Frontline Plumbing Services,Plumbing,Austin,99200,2020-11-10,2023-11-10,4.6,N
+VEN-0024,Premier Roofing Co,Roofing,Austin,62000,2022-05-23,2025-05-22,3.2,Y
+VEN-0025,Frontline Roofing Co,Roofing,Dallas,153300,2021-03-16,2024-03-15,4.1,Y
+VEN-0026,ProTech Roofing Solutions,Roofing,Tampa,186600,2021-06-02,2024-06-01,3.8,Y
+VEN-0027,Sunbelt Snow Co,Snow Removal,Philadelphia,37700,2022-11-21,2025-11-20,4.8,N
+VEN-0028,Summit Snow Co,Snow Removal,Philadelphia,190000,2020-03-25,2022-03-25,3.3,N
+VEN-0029,Regional Snow Co,Snow Removal,Newark,141700,2021-01-20,2024-01-20,4.0,N
+VEN-0030,United Waste Co,Waste,Dallas,168900,2020-04-08,2022-04-08,3.8,N
+VEN-0031,Allstate Waste Solutions,Waste,Dallas,120400,2021-01-03,2024-01-03,4.6,Y
+VEN-0032,Cornerstone Waste Services,Waste,Tampa,85900,2022-04-20,2024-04-19,4.4,Y
+VEN-0033,Apex Waste Group,Waste,Philadelphia,149400,2022-07-08,2025-07-07,3.5,N
+VEN-0034,Metro Waste Group,Waste,Newark,54200,2021-05-08,2024-05-07,4.7,Y
+VEN-0035,Elite Fire LLC,Fire & Life Safety,Charlotte,171700,2021-02-16,2023-02-16,4.2,N
+VEN-0036,Apex Fire Services,Fire & Life Safety,Phoenix,24500,2021-07-14,2024-07-13,3.2,N
+VEN-0037,Metro Fire Co,Fire & Life Safety,Newark,116000,2022-02-11,2024-02-11,4.4,N
+VEN-0038,Frontline Fire Co,Fire & Life Safety,Austin,35800,2022-12-30,2024-12-29,3.3,N
+VEN-0039,Apex Fire Solutions,Fire & Life Safety,Philadelphia,175000,2021-02-19,2023-02-19,5.0,N

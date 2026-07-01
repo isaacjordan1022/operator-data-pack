@@ -1,0 +1,38 @@
+transaction_id,property_id,type,close_date,price,cap_rate,price_per_sqft_or_unit,buyer,seller,broker,broker_firm,debt_amount,equity_amount
+TX-0001,PROP-0001,Acquisition,2023-12-11,78539000,7.56,123.28,Meridian Property Group,Waypoint Capital,Vincent Cho,Newmark,51539000,27000000
+TX-0002,PROP-0002,Acquisition,2021-10-12,51287000,6.96,98.11,Meridian Property Group,Elmwood Holdings,Derek Holloway,CBRE,31292000,19995000
+TX-0003,PROP-0003,Acquisition,2022-09-28,41228000,5.16,226.13,Meridian Property Group,Elmwood Partners,Diana Voss,Marcus & Millichap,27713000,13515000
+TX-0004,PROP-0004,Acquisition,2023-07-16,50678000,6.35,217502.0,Meridian Property Group,Catalyst Partners,Paul Anders,Eastdil Secured,28573000,22105000
+TX-0005,PROP-0005,Acquisition,2022-08-21,85685000,6.88,245.31,Meridian Property Group,Foundry Partners,Rebecca Sterling,Marcus & Millichap,59446000,26239000
+TX-0006,PROP-0006,Acquisition,2024-08-19,75267000,6.87,356.94,Meridian Property Group,Elmwood Capital,Sofia Ramirez,Marcus & Millichap,46274000,28993000
+TX-0007,PROP-0007,Acquisition,2021-07-24,102905000,6.13,346.47,Meridian Property Group,Bright Holdings,Diana Voss,Newmark,67936000,34969000
+TX-0008,PROP-0008,Acquisition,2021-05-01,14403000,6.06,258.5,Meridian Property Group,Dynamo Partners,Marcus Trent,Eastdil Secured,9740000,4663000
+TX-0009,PROP-0009,Acquisition,2022-04-14,46505000,5.72,88.18,Meridian Property Group,Lumen Partners,Paul Anders,CBRE,29306000,17199000
+TX-0010,PROP-0010,Acquisition,2023-12-29,19378000,7.05,322.95,Meridian Property Group,Optima Realty,Grace Delaney,Colliers,12343000,7035000
+TX-0011,PROP-0011,Acquisition,2024-12-28,51622000,6.15,276053.0,Meridian Property Group,Delta Holdings,Vincent Cho,CBRE,28868000,22754000
+TX-0012,PROP-0012,Acquisition,2021-07-11,59535000,6.11,328.41,Meridian Property Group,Fortis Holdings,Sofia Ramirez,Berkadia,37763000,21772000
+TX-0013,PROP-0013,Acquisition,2022-09-23,74210000,4.56,249865.0,Meridian Property Group,Pinnacle Capital,Diana Voss,Eastdil Secured,41209000,33001000
+TX-0014,PROP-0014,Acquisition,2022-10-25,39367000,4.85,148.41,Meridian Property Group,Juniper Holdings,Naomi Frost,Colliers,24578000,14789000
+TX-0015,PROP-0015,Acquisition,2024-04-28,57491000,6.16,284.06,Meridian Property Group,Bright Partners,Marcus Trent,Colliers,33163000,24328000
+TX-0016,PROP-0016,Acquisition,2021-03-17,50618000,7.73,404.22,Meridian Property Group,Ironclad Realty,Paul Anders,JLL,28175000,22443000
+TX-0017,PROP-0017,Acquisition,2021-08-30,43352000,5.75,116.14,Meridian Property Group,Granite Realty,Grace Delaney,Colliers,29648000,13704000
+TX-0018,PROP-0018,Acquisition,2023-12-09,37450000,6.53,252.5,Meridian Property Group,Anchor Capital,Naomi Frost,JLL,24725000,12725000
+TX-0019,PROP-0019,Acquisition,2023-01-30,22772000,6.22,133.66,Meridian Property Group,Sentinel Capital,Grace Delaney,Colliers,14888000,7884000
+TX-0020,PROP-0020,Acquisition,2024-08-04,105293000,5.02,283.45,Meridian Property Group,Blue Ridge Partners,Grace Delaney,Colliers,58647000,46646000
+TX-0021,PROP-0021,Acquisition,2022-01-31,44382000,4.54,343.79,Meridian Property Group,Sentinel Partners,Rebecca Sterling,Colliers,28225000,16157000
+TX-0022,PROP-0022,Acquisition,2021-06-05,92639000,6.7,279876.0,Meridian Property Group,Foundry Capital,Paul Anders,Colliers,57164000,35475000
+TX-0023,PROP-0023,Acquisition,2024-12-01,45800000,7.56,315.91,Meridian Property Group,Dynamo Holdings,Rebecca Sterling,CBRE,30176000,15624000
+TX-0024,PROP-0024,Acquisition,2022-01-31,16032000,6.53,336.82,Meridian Property Group,Juniper Realty,Rebecca Sterling,JLL,9527000,6505000
+TX-0025,PROP-0025,Acquisition,2022-09-03,59254000,6.64,237968.0,Meridian Property Group,Dynamo Realty,Marcus Trent,Marcus & Millichap,36524000,22730000
+TX-0026,PROP-0026,Acquisition,2022-08-20,35961000,5.88,255.7,Meridian Property Group,Horizon Capital,Diana Voss,Marcus & Millichap,21936000,14025000
+TX-0027,PROP-0027,Acquisition,2024-03-26,102681000,7.14,396.14,Meridian Property Group,Anchor Capital,Vincent Cho,CBRE,71572000,31109000
+TX-0028,PROP-0028,Acquisition,2024-04-22,50684000,5.73,259918.0,Meridian Property Group,Bright Realty,Diana Voss,Colliers,31403000,19281000
+TX-0029,PROP-0009,Disposition,2025-11-03,32757080,9.05,62.11,Blue Ridge Capital,Meridian Property Group,Vincent Cho,Eastdil Secured,0,32757080
+TX-0030,PROP-0015,Disposition,2024-04-06,68017850,5.5,336.07,Anchor REIT,Meridian Property Group,Derek Holloway,Berkadia,0,68017850
+TX-0031,PROP-0013,Disposition,2024-07-17,94362379,4.6,317718.0,Ironclad REIT,Meridian Property Group,Sofia Ramirez,Newmark,0,94362379
+TX-0032,PROP-0026,Disposition,2025-05-09,49751672,5.41,353.76,Bright Group,Meridian Property Group,Derek Holloway,Cushman & Wakefield,0,49751672
+TX-0033,PROP-0017,Disposition,2024-04-28,50424464,5.52,135.09,Bright Capital,Meridian Property Group,Derek Holloway,CBRE,0,50424464
+TX-0034,PROP-0001,Disposition,2024-11-02,86160527,5.16,135.24,Blue Ridge Group,Meridian Property Group,Paul Anders,JLL,0,86160527
+TX-0035,PROP-0014,Disposition,2025-06-10,46026912,5.77,173.52,Pinnacle REIT,Meridian Property Group,Naomi Frost,JLL,0,46026912
+TX-0036,PROP-0025,Disposition,2025-10-25,76642581,5.76,307802.0,Dynamo Group,Meridian Property Group,Sofia Ramirez,JLL,0,76642581
+TX-0037,PROP-0015,Refinance,2023-06-15,37399000,6.16,184.78,Meridian Property Group,Meridian Property Group,Rebecca Sterling,Eastdil Secured,37399000,0
