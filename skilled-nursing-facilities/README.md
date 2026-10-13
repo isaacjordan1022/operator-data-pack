@@ -10,7 +10,7 @@
 (a mix of Skilled Nursing Facilities and a few Assisted Living communities) spread across the
 Midwest and Southeast — Columbus, Indianapolis, Nashville, Louisville, St. Louis, Cincinnati,
 Charlotte, Atlanta, Memphis, Kansas City, Grand Rapids, and Knoxville. The portfolio runs roughly
-**1,560 licensed beds** and served **5,500+ distinct residents** across **10,500+ admissions**
+**1,600 licensed beds** and served **5,500+ distinct residents** across **10,500+ admissions**
 over five full years (**2021-01-01 → 2025-12-31**).
 
 The data is built to be internally consistent (referential integrity via `facility_id`,
@@ -24,7 +24,7 @@ The data isn't flat — several facilities carry narratives an analyst can surfa
 
 | Facility | Story |
 |---|---|
-| **Cedar Grove Bluff City** (Memphis, `facility_id=9`) | The **struggling 2-star**: ~29% agency staffing, ~68% annualized turnover, the most survey deficiencies at the highest severities, ~$589K in civil monetary penalties, and elevated AR. |
+| **Cedar Grove Bluff City** (Memphis, `facility_id=9`) | The **struggling 2-star** (one of two, with Peachtree; Bluff City has the lower health-inspection and quality stars): ~29% agency staffing, ~68% annualized turnover, the most survey deficiencies at the highest severities, ~$589K in civil monetary penalties, and elevated AR. |
 | **Cedar Grove Charlotte South** (`facility_id=7`) | The **turnaround story**: occupancy, HPPD, and quality all trend up over the five years; antipsychotic use falls ~19% → ~11%, agency % and turnover decline. |
 | **Cedar Grove Gateway** (St. Louis, `facility_id=5`) | A **rehospitalization spike** from 2022-Q3 through 2023-Q2 (~30% vs a ~23% baseline). |
 | **Managed Care payer, portfolio-wide** | The **slow payer**: ~28% of Managed Care AR sits in the 90+ day buckets vs ~14% for Medicaid — an agency-wide collections problem. |
@@ -83,7 +83,7 @@ Point Claude (or your BI tool) at this folder and ask for:
 
 2. **"From `daily_census.csv`, render a 100%-stacked-area chart of payer mix across all 60 months
    for the whole portfolio, then a small-multiples grid of the same — one panel per facility — so
-   I can spot the sites drifting toward Medicaid. Overlay the 2021 COVID census trough."**
+   I can see whether any site's payer mix is shifting. Overlay the 2021 COVID census trough."**
 
 3. **"Using `staffing_pbj.csv`, plot a `total_hppd`-vs-`turnover_rate_annualized` scatter with a
    quadrant risk overlay (low-staffing / high-turnover = danger). Size points by `agency_pct` and

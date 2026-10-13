@@ -3,7 +3,7 @@
 **Fictional operator. Real texture.** Meridian Property Group is a privately held
 commercial and multifamily real estate operator running **28 properties** across the
 Sun Belt and Northeast — office, retail, industrial/flex, multifamily, and mixed-use —
-with roughly **$450M in assets under management**. This pack is a full back-office
+valued at about **$1.77B** in total (about **$1.29B** across the 20 still held; 8 were sold during the period). This pack is a full back-office
 export spanning **five calendar years (Jan 2021 – Dec 2025)** at monthly grain: the
 rent roll, operating statements, the debt stack, leasing, CapEx, work orders, taxes,
 insurance, transactions, and market comps.
@@ -59,11 +59,12 @@ The file attendees will most often point Claude at. Four styled, filterable tabs
 Real portfolios have narratives. These are seeded in on purpose so charts have
 something to *say*:
 
-- **Distressed office asset (`PROP-0009`)** — occupancy slides from ~90% (2021) to
+- **Distressed industrial asset (`PROP-0009`, Everline Distribution)** — occupancy slides from ~90% (2021) to
   ~58% (2024) before a partial recovery; valuation is impaired ~28%; DSCR dips below
-  1.0x; it's ultimately sold. A classic office-return-to-office story.
-- **Multifamily lease-up (`PROP-0021`)** — delivered in 2022, ramps from ~0% to a
-  stabilized ~95% over two years, with elevated marketing spend during the ramp.
+  1.0x; it's ultimately sold. A classic distressed-asset story.
+- **Office lease-up (`PROP-0021`, Watermark Tower)** — acquired in January 2022 well below
+  stabilized occupancy (~57% average that year), then leases up to a stabilized ~95% by 2024,
+  with elevated marketing spend during the ramp.
 - **Big-CapEx year (`PROP-0004`)** — a ~$1.6M capital year in 2023 (lobby, HVAC,
   facade) that dwarfs the ~$170K/yr baseline.
 - **Refinance (`PROP-0015`)** — refinanced in mid-2023; carries two `loan_id` records

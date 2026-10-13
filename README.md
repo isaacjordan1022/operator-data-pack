@@ -9,14 +9,14 @@ Everything here is invented. No real people, no real PHI, no real companies' boo
 ## Pick your pack
 
 ### 🏢 [`real-estate-portfolio/`](./real-estate-portfolio) — Meridian Property Group
-A commercial + multifamily operator. 28 properties (office, retail, industrial, multifamily, mixed-use) across the Sun Belt and Northeast, ~$450M AUM, 2021–2025.
+A commercial + multifamily operator. 28 properties (office, retail, industrial, multifamily, mixed-use) across the Sun Belt and Northeast, about $1.77B in current valuations (8 sold during the period), 2021–2025.
 
 Rent rolls, leases, tenants, the debt stack, property-level operating statements (NOI), CapEx projects, work orders, vendors, property taxes, insurance, and a folder of market comps. **~166,000 rows across 13 files** plus a 4-tab Excel model.
 
 > If you own, manage, or invest in buildings — start here.
 
 ### 🏥 [`skilled-nursing-facilities/`](./skilled-nursing-facilities) — Cedar Grove Care Group
-A skilled-nursing / senior-care operator. 12 facilities (~1,500 beds) across the Midwest and Southeast, 2021–2025.
+A skilled-nursing / senior-care operator. 12 facilities (1,600 licensed beds) across the Midwest and Southeast, 2021–2025.
 
 Residents and admissions, daily census with full payer mix, PDPM case-mix, billing and AR aging, PBJ staffing (HPPD, agency %, turnover), CMS Five-Star, MDS quality measures, survey deficiencies (F-tags), facility P&L, vendors, medical supplies, and insurance. **~135,000 rows across 14 files** plus a 4-tab Excel model.
 
